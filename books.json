@@ -9,54 +9,54 @@
     "practice": "Po kávě otevři učebnici a přečti jednu stránku.",
     "quiz": [
       {
-        "question": "Který pojem z knihy souvisí s tématem: Clear spojuje identitu s každodenním jednáním. Malý splněný úkol je důkazem směru, kterým se člověk vydává.?",
+        "question": "Co Clear doporučuje při začátku návyku?",
         "options": [
-          "identita",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Zmenšit první krok",
+          "Zvýšit náročnost",
+          "Čekat na motivaci"
         ],
         "answer": 0,
-        "explanation": "Pojem k zopakování: identita"
+        "explanation": "Správná odpověď: Zmenšit první krok."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Čtyři fáze návyku jsou podnět, touha, reakce a odměna. Žádoucí jednání usnadní viditelné připomenutí, přitažlivost, nízká náročnost a bezprostřední uspokojení. Nežádoucí návyk lze oslabit opačným postupem.?",
+        "question": "Co je podnět?",
         "options": [
-          "prostředí",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Výsledná odměna",
+          "Dlouhodobý cíl",
+          "Spouštěč chování"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: prostředí"
+        "answer": 2,
+        "explanation": "Správná odpověď: Spouštěč chování."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Začni dvouminutovou verzí činnosti. Připoj ji k existující rutině a sleduj pravidelnost, ne dokonalost.?",
+        "question": "Jak upravit prostředí?",
         "options": [
-          "dvouminutový začátek",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Skrýt všechny pomůcky",
+          "Zviditelnit žádoucí činnost",
+          "Měnit cíle denně"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: dvouminutový začátek"
+        "answer": 1,
+        "explanation": "Správná odpověď: Zviditelnit žádoucí činnost."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Návyk není řešením všech překážek; zdraví, prostředky a pracovní podmínky také rozhodují. Metafora procentního růstu není předpovědí skutečného výkonu.?",
+        "question": "Co znamená navázání návyku?",
         "options": [
-          "podnět",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Připojit jej k existující rutině",
+          "Provádět jej náhodně",
+          "Nahradit plán odměnou"
         ],
         "answer": 0,
-        "explanation": "Pojem k zopakování: podnět"
+        "explanation": "Správná odpověď: Připojit jej k existující rutině."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Změna začíná prostředím a opakováním, nikoli pouhým předsevzetím.?",
+        "question": "Jak reagovat na vynechání?",
         "options": [
-          "návrat po vynechání",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Zrušit celý plán",
+          "Zdvojnásobit vždy náročnost",
+          "Vrátit se k rutině"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: návrat po vynechání"
+        "answer": 2,
+        "explanation": "Správná odpověď: Vrátit se k rutině."
       }
     ],
     "status": "draft"
@@ -71,54 +71,54 @@
     "practice": "Na 45 minut vypni oznámení a dokonči jedinou část projektu.",
     "quiz": [
       {
-        "question": "Který pojem z knihy souvisí s tématem: Newport odlišuje činnosti vyžadující intenzivní myšlení od rutinních povinností. Schopnost soustředit se považuje za trénovatelnou.?",
+        "question": "Co je hluboká práce?",
         "options": [
-          "hluboká práce",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Rychlé odpovídání na zprávy",
+          "Nerušená kognitivně náročná činnost",
+          "Každá práce přesčas"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: hluboká práce"
+        "answer": 1,
+        "explanation": "Správná odpověď: Nerušená kognitivně náročná činnost."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Pravidelné bloky soustředění, plánování přestávek a omezení přepínání mezi úkoly pomáhají vytvořit pracovní režim. Digitální nástroje posuzuj podle jejich přínosu, ne podle samotné dostupnosti.?",
+        "question": "Co je povrchní práce?",
         "options": [
-          "povrchní práce",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Rutinní úkol s nízkou kognitivní náročností",
+          "Každá práce s počítačem",
+          "Každá spolupráce"
         ],
         "answer": 0,
-        "explanation": "Pojem k zopakování: povrchní práce"
+        "explanation": "Správná odpověď: Rutinní úkol s nízkou kognitivní náročností."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Stanov předem výsledek pracovního bloku, připrav podklady a odlož komunikaci na dohodnutý čas. Trénuj schopnost nevytahovat telefon při každé chvíli nudy.?",
+        "question": "Jak chránit pozornost?",
         "options": [
-          "časový blok",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Kontrolovat zprávy každou minutu",
+          "Střídat úkoly bez plánu",
+          "Vyhradit časový blok"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: časový blok"
+        "answer": 2,
+        "explanation": "Správná odpověď: Vyhradit časový blok."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Ne všechny profese umožňují izolaci. Koncentrace nesmí vytlačit potřebnou komunikaci, odpočinek ani bezpečnost.?",
+        "question": "Jak hodnotit digitální nástroj?",
         "options": [
-          "digitální rozptylování",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Podle počtu funkcí",
+          "Podle přínosu pro důležité cíle",
+          "Podle popularity"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: digitální rozptylování"
+        "answer": 1,
+        "explanation": "Správná odpověď: Podle přínosu pro důležité cíle."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Náročná práce potřebuje chráněnou pozornost.?",
+        "question": "Proč trénovat toleranci nudy?",
         "options": [
-          "odpočinek",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Omezit automatické hledání podnětů",
+          "Zcela odstranit odpočinek",
+          "Zvýšit počet oznámení"
         ],
         "answer": 0,
-        "explanation": "Pojem k zopakování: odpočinek"
+        "explanation": "Správná odpověď: Omezit automatické hledání podnětů."
       }
     ],
     "status": "draft"
@@ -133,54 +133,54 @@
     "practice": "Zruš jednu málo přínosnou schůzku a volný čas věnuj prioritě.",
     "quiz": [
       {
-        "question": "Který pojem z knihy souvisí s tématem: McKeown chápe esencialismus jako vědomou volbu toho, čemu věnujeme omezené zdroje. Nejde o rychlejší plnění všech požadavků.?",
+        "question": "Co je esencialismus?",
         "options": [
-          "volba",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Zrychlení všech činností",
+          "Odmítnutí všech povinností",
+          "Výběr nejdůležitějších závazků"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: volba"
+        "answer": 2,
+        "explanation": "Správná odpověď: Výběr nejdůležitějších závazků."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Nejdříve prozkoumej možnosti, potom vyřaď méně důležité a nakonec usnadni provedení vybraných závazků. Skutečná volba vyžaduje přijetí kompromisů.?",
+        "question": "Co vyžaduje volba?",
         "options": [
-          "kompromis",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Splnění všech možností",
+          "Přijetí kompromisu",
+          "Nulové riziko"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: kompromis"
+        "answer": 1,
+        "explanation": "Správná odpověď: Přijetí kompromisu."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Před přijetím nabídky si vyjasni kritéria. Vytvoř si rezervu v kalendáři a odmítej zdvořile, bez zbytečných slibů.?",
+        "question": "Jak posoudit nabídku?",
         "options": [
-          "odmítnutí",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Podle předem určených kritérií",
+          "Podle naléhání druhých",
+          "Podle délky nabídky"
         ],
         "answer": 0,
-        "explanation": "Pojem k zopakování: odmítnutí"
+        "explanation": "Správná odpověď: Podle předem určených kritérií."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Možnost odmítat práci je nerovnoměrně rozložená. Rodinné a pracovní povinnosti někdy nelze redukovat na osobní preference.?",
+        "question": "Proč mít rezervu?",
         "options": [
-          "rezerva",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Pro více zbytečných schůzek",
+          "Pro odstranění priorit",
+          "Pro neočekávané komplikace"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: rezerva"
+        "answer": 2,
+        "explanation": "Správná odpověď: Pro neočekávané komplikace."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Méně závazků může přinést kvalitnější výsledky.?",
+        "question": "Jak odmítnout závazek?",
         "options": [
-          "kritéria",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Slíbit vše",
+          "Jasně a zdvořile",
+          "Ignorovat všechny lidi"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: kritéria"
+        "answer": 1,
+        "explanation": "Správná odpověď: Jasně a zdvořile."
       }
     ],
     "status": "draft"
@@ -195,54 +195,54 @@
     "practice": "Místo položky opravit auto napiš zavolat do servisu a objednat diagnostiku.",
     "quiz": [
       {
-        "question": "Který pojem z knihy souvisí s tématem: Allenův systém GTD převádí nejasné závazky na rozhodnutí a konkrétní kroky.?",
+        "question": "Kam zachytit závazek?",
         "options": [
-          "zachycení",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Do důvěryhodného systému",
+          "Pouze do paměti",
+          "Do náhodného kalendáře"
         ],
         "answer": 0,
-        "explanation": "Pojem k zopakování: zachycení"
+        "explanation": "Správná odpověď: Do důvěryhodného systému."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Pět činností systému zahrnuje zachycení, ujasnění, uspořádání, reflexi a provedení. U každé položky rozhodni, zda vyžaduje akci. Vícekrokový výsledek je projekt; jeho další krok eviduj samostatně.?",
+        "question": "Co je další krok?",
         "options": [
-          "další krok",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Obecný záměr",
+          "Seznam hodnot",
+          "Konkrétní proveditelná akce"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: další krok"
+        "answer": 2,
+        "explanation": "Správná odpověď: Konkrétní proveditelná akce."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Krátkou akci lze při zpracování rovnou provést, delší odložit na seznam či delegovat. Kalendář používej pro časově vázané závazky. Týdenní revize obnovuje důvěru v systém.?",
+        "question": "Co je projekt v GTD?",
         "options": [
-          "projekt",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Pouze placená zakázka",
+          "Výsledek vyžadující více kroků",
+          "Každá dvouminutová akce"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: projekt"
+        "answer": 1,
+        "explanation": "Správná odpověď: Výsledek vyžadující více kroků."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Příliš složitá organizace může sama spotřebovávat čas. GTD pomáhá spravovat závazky, ale samo neurčuje životní hodnoty.?",
+        "question": "Co patří do kalendáře?",
         "options": [
-          "kalendář",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Časově vázaný závazek",
+          "Všechny možné nápady",
+          "Každý neurčitý cíl"
         ],
         "answer": 0,
-        "explanation": "Pojem k zopakování: kalendář"
+        "explanation": "Správná odpověď: Časově vázaný závazek."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Spolehlivý systém úkolů snižuje potřebu držet závazky v hlavě.?",
+        "question": "Proč týdenní revize?",
         "options": [
-          "týdenní revize",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Vymazat projekty",
+          "Přestat plánovat",
+          "Aktualizovat systém"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: týdenní revize"
+        "answer": 2,
+        "explanation": "Správná odpověď: Aktualizovat systém."
       }
     ],
     "status": "draft"
@@ -257,54 +257,54 @@
     "practice": "Před řešením rodinného sporu vlastními slovy zopakuj, jak situaci vnímá druhý.",
     "quiz": [
       {
-        "question": "Který pojem z knihy souvisí s tématem: Covey popisuje vývoj od závislosti přes samostatnost k vzájemné závislosti. První tři návyky se týkají osobní odpovědnosti, další tři mezilidských vztahů a poslední obnovy sil.?",
+        "question": "Co znamená proaktivita?",
         "options": [
-          "proaktivita",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Ovládat všechny okolnosti",
+          "Volit vlastní reakci",
+          "Nikdy nežádat pomoc"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: proaktivita"
+        "answer": 1,
+        "explanation": "Správná odpověď: Volit vlastní reakci."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Proaktivita zdůrazňuje vlastní volbu reakce. Představa cílového stavu stanovuje směr a priorita důležitých činností promítá hodnoty do času. Ve vztazích hledej vzájemný prospěch, nejdříve porozuměj druhému a využívej rozdílné perspektivy.?",
+        "question": "Co znamená začínat s cílem?",
         "options": [
-          "cílový stav",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Ujasnit žádoucí výsledek",
+          "Jednat bez směru",
+          "Řešit pouze naléhavost"
         ],
         "answer": 0,
-        "explanation": "Pojem k zopakování: cílový stav"
+        "explanation": "Správná odpověď: Ujasnit žádoucí výsledek."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Pravidelně obnovuj fyzické, mentální, sociální a duchovní zdroje. Rozlišuj naléhavost od důležitosti.?",
+        "question": "Které úkoly chránit?",
         "options": [
-          "důležitost",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Pouze naléhavé",
+          "Pouze snadné",
+          "Důležité i nenaléhavé"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: důležitost"
+        "answer": 2,
+        "explanation": "Správná odpověď: Důležité i nenaléhavé."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Rámec je hodnotový, nikoli soubor univerzálně prokázaných zákonů. Ne každý konflikt umožňuje oboustranně výhodné řešení.?",
+        "question": "Co předchází snaze být pochopen?",
         "options": [
-          "porozumění",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Prosazení názoru",
+          "Snaha porozumět druhému",
+          "Ukončení rozhovoru"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: porozumění"
+        "answer": 1,
+        "explanation": "Správná odpověď: Snaha porozumět druhému."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Efektivita vychází z charakteru, hodnot a spolupráce.?",
+        "question": "Co je obnova sil?",
         "options": [
-          "obnova",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Péče o více oblastí života",
+          "Práce bez přestávek",
+          "Pouze finanční růst"
         ],
         "answer": 0,
-        "explanation": "Pojem k zopakování: obnova"
+        "explanation": "Správná odpověď: Péče o více oblastí života."
       }
     ],
     "status": "draft"
@@ -319,54 +319,54 @@
     "practice": "Když odpoledne saháš po telefonu, zjisti, zda hledáš odpočinek, kontakt nebo únik od náročného úkolu.",
     "quiz": [
       {
-        "question": "Který pojem z knihy souvisí s tématem: Duhigg popisuje automatizované chování jednotlivců i organizací prostřednictvím smyčky návyku.?",
+        "question": "Co tvoří smyčku návyku?",
         "options": [
-          "podnět",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Cíl, rozpočet, termín",
+          "Talent, výkon, plat",
+          "Podnět, rutina, odměna"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: podnět"
+        "answer": 2,
+        "explanation": "Správná odpověď: Podnět, rutina, odměna."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Podnět spouští rutinu, po ní následuje odměna. Změna může spočívat v hledání náhradní rutiny při zachování podobného podnětu a odměny. Je potřeba zjistit, jakou potřebu chování skutečně plní.?",
+        "question": "Jak měnit rutinu?",
         "options": [
-          "rutina",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Ignorovat odměnu",
+          "Hledat alternativu plnící podobnou potřebu",
+          "Odstranit všechny podněty"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: rutina"
+        "answer": 1,
+        "explanation": "Správná odpověď: Hledat alternativu plnící podobnou potřebu."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Autor diskutuje také klíčové návyky, které mohou ovlivnit další oblasti, a roli sociální podpory při změně.?",
+        "question": "Co zkoumat u odměny?",
         "options": [
-          "odměna",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Jakou potřebu plní",
+          "Pouze cenu",
+          "Pouze čas"
         ],
         "answer": 0,
-        "explanation": "Pojem k zopakování: odměna"
+        "explanation": "Správná odpověď: Jakou potřebu plní."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Jednoduchý model nevystihuje všechny mechanismy učení ani závislostí. Příběhy z knihy nejsou důkazem, že metoda funguje každému.?",
+        "question": "Co je klíčový návyk?",
         "options": [
-          "náhradní rutina",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Nejdražší návyk",
+          "Každá ranní činnost",
+          "Návyk ovlivňující další oblasti"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: náhradní rutina"
+        "answer": 2,
+        "explanation": "Správná odpověď: Návyk ovlivňující další oblasti."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Návyky lze zkoumat prostřednictvím opakujících se spouštěčů a odměn.?",
+        "question": "Co může podpořit změnu?",
         "options": [
-          "sociální podpora",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Utajení všech cílů",
+          "Sociální podpora",
+          "Náhodné tresty"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: sociální podpora"
+        "answer": 1,
+        "explanation": "Správná odpověď: Sociální podpora."
       }
     ],
     "status": "draft"
@@ -381,54 +381,54 @@
     "practice": "Ponech zprávy od rodiny, ale sociální sítě otevři pouze v předem určeném čase.",
     "quiz": [
       {
-        "question": "Který pojem z knihy souvisí s tématem: Newport prosazuje záměrné používání technologií a odmítá představu, že každý dílčí přínos automaticky ospravedlňuje používání aplikace.?",
+        "question": "Co určuje výběr technologií?",
         "options": [
-          "hodnoty",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Osobní hodnoty",
+          "Popularita aplikace",
+          "Počet oznámení"
         ],
         "answer": 0,
-        "explanation": "Pojem k zopakování: hodnoty"
+        "explanation": "Správná odpověď: Osobní hodnoty."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Navrhuje přibližně třicetidenní období omezení volitelných technologií. Uvolněný čas je příležitostí obnovit smysluplné činnosti. Při návratu aplikací stanov jejich účel a pravidla používání.?",
+        "question": "Jak dlouhý úklid Newport navrhuje?",
         "options": [
-          "volitelné technologie",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Jednu hodinu",
+          "Deset let",
+          "Přibližně 30 dní"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: volitelné technologie"
+        "answer": 2,
+        "explanation": "Správná odpověď: Přibližně 30 dní."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Důležitý je čas bez neustálého příjmu cizích podnětů, osobní rozhovory a aktivní odpočinek. Technologie lze používat selektivně místo úplného odmítnutí.?",
+        "question": "Co omezovat při úklidu?",
         "options": [
-          "digitální úklid",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Nutnou zdravotní komunikaci",
+          "Volitelné technologie",
+          "Veškerou práci"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: digitální úklid"
+        "answer": 1,
+        "explanation": "Správná odpověď: Volitelné technologie."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Digitální kontakt je pro některé lidi nezbytný. Omezení nesmí narušit práci, dostupnost pomoci či důležité vztahy.?",
+        "question": "Co dělat s uvolněným časem?",
         "options": [
-          "aktivní odpočinek",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Obnovit smysluplné aktivity",
+          "Hledat další informační proud",
+          "Pouze čekat"
         ],
         "answer": 0,
-        "explanation": "Pojem k zopakování: aktivní odpočinek"
+        "explanation": "Správná odpověď: Obnovit smysluplné aktivity."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Digitální nástroje mají sloužit hodnotám člověka, nikoli určovat jeho den.?",
+        "question": "Jak vracet aplikace?",
         "options": [
-          "pravidla",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Všechny automaticky",
+          "Podle reklamy",
+          "S jasným účelem a pravidly"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: pravidla"
+        "answer": 2,
+        "explanation": "Správná odpověď: S jasným účelem a pravidly."
       }
     ],
     "status": "draft"
@@ -443,54 +443,54 @@
     "practice": "Vyber dva osobní projekty a další vědomě odlož na později.",
     "quiz": [
       {
-        "question": "Který pojem z knihy souvisí s tématem: Burkeman zpochybňuje představu, že správná produktivita jednou odstraní všechny resty. Přibližně čtyři tisíce týdnů ilustrují délku osmdesátiletého života.?",
+        "question": "Co ilustrují čtyři tisíce týdnů?",
         "options": [
-          "konečnost",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Ideální pracovní týden",
+          "Konečnost života",
+          "Délku kariéry každého člověka"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: konečnost"
+        "answer": 1,
+        "explanation": "Správná odpověď: Konečnost života."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Vyšší efektivita může vytvářet další požadavky. Volba jedné činnosti znamená vzdát se jiné možnosti. Autor podporuje přijetí omezení místo nekonečné honby za kontrolou.?",
+        "question": "Co může přinést vyšší efektivita?",
         "options": [
-          "volba",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Další požadavky",
+          "Konec všech povinností",
+          "Jistotu úplné kontroly"
         ],
         "answer": 0,
-        "explanation": "Pojem k zopakování: volba"
+        "explanation": "Správná odpověď: Další požadavky."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Věnuj čas důležitému už nyní, omez množství současných projektů a připusť, že některé věci zůstanou nedokončené. Odpočinek nemusí ospravedlňovat budoucí výkon.?",
+        "question": "Co znamená volba?",
         "options": [
-          "omezení projektů",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Získat všechny možnosti",
+          "Odstranit nejistotu",
+          "Vzdát se jiné možnosti"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: omezení projektů"
+        "answer": 2,
+        "explanation": "Správná odpověď: Vzdát se jiné možnosti."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Přijetí omezení nenahrazuje plánování ani řešení nespravedlivých pracovních podmínek. Jde spíše o filozofický rámec než přesnou metodu.?",
+        "question": "Jak omezit rozpracovanost?",
         "options": [
-          "odpočinek",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Začít všechny projekty",
+          "Zmenšit počet souběžných projektů",
+          "Ignorovat priority"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: odpočinek"
+        "answer": 1,
+        "explanation": "Správná odpověď: Zmenšit počet souběžných projektů."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Čas je konečný a nelze zvládnout všechny možnosti.?",
+        "question": "Jak chápat odpočinek?",
         "options": [
-          "přijetí nejistoty",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Má hodnotu i sám o sobě",
+          "Musí vždy zvýšit výkon",
+          "Je vždy ztrátou času"
         ],
         "answer": 0,
-        "explanation": "Pojem k zopakování: přijetí nejistoty"
+        "explanation": "Správná odpověď: Má hodnotu i sám o sobě."
       }
     ],
     "status": "draft"
@@ -505,54 +505,54 @@
     "practice": "Před kontrolou běžných e-mailů připrav důležitou nabídku zákazníkovi.",
     "quiz": [
       {
-        "question": "Který pojem z knihy souvisí s tématem: Tracy využívá metaforu nepříjemné žáby pro důležitou činnost, kterou člověk odkládá. Zaměřuje se na překonávání prokrastinace.?",
+        "question": "Co představuje žába?",
         "options": [
-          "priorita",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Nejkratší úkol",
+          "Každou schůzku",
+          "Důležitý odkládaný úkol"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: priorita"
+        "answer": 2,
+        "explanation": "Správná odpověď: Důležitý odkládaný úkol."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Stanov cíle písemně, připrav plán a rozliš úkoly podle jejich důsledků. Metoda ABCDE třídí priority; princip 80/20 připomíná nerovnoměrný přínos činností.?",
+        "question": "Podle čeho třídit priority?",
         "options": [
-          "písemný plán",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Podle abecedy názvu",
+          "Podle důsledků",
+          "Podle barvy poznámky"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: písemný plán"
+        "answer": 1,
+        "explanation": "Správná odpověď: Podle důsledků."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Rozděl velký úkol na zvládnutelné kroky, připrav prostředky a začni bez čekání na dokonalé podmínky. Chraň čas potřebný k dokončení.?",
+        "question": "Co připomíná princip 80/20?",
         "options": [
-          "důsledky",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Nerovnoměrný přínos činností",
+          "Přesný zákon všech výsledků",
+          "Nutnost pracovat 80 hodin"
         ],
         "answer": 0,
-        "explanation": "Pojem k zopakování: důsledky"
+        "explanation": "Správná odpověď: Nerovnoměrný přínos činností."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Nejvyšší priorita nemusí být vždy nejobtížnější. Únava, zdravotní stav a závislosti mezi úkoly mohou vyžadovat jiný postup.?",
+        "question": "Jak začít velký úkol?",
         "options": [
-          "rozložení úkolu",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Čekat na dokonalé podmínky",
+          "Zrušit plán",
+          "Rozdělit jej na kroky"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: rozložení úkolu"
+        "answer": 2,
+        "explanation": "Správná odpověď: Rozdělit jej na kroky."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Začni úkolem, jehož splnění má největší význam.?",
+        "question": "Co má chránit plán?",
         "options": [
-          "zahájení",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Každé vyrušení",
+          "Čas na důležité činnosti",
+          "Pouze rutinu"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: zahájení"
+        "answer": 1,
+        "explanation": "Správná odpověď: Čas na důležité činnosti."
       }
     ],
     "status": "draft"
@@ -567,54 +567,54 @@
     "practice": "Před výrobou série ověř klíčový technologický postup na zkušebním kusu.",
     "quiz": [
       {
-        "question": "Který pojem z knihy souvisí s tématem: Keller a Papasan zdůrazňují soustředění na činnost s největší pákou. Mnoho splněných úkolů nemusí znamenat významný pokrok.?",
+        "question": "Co hledá ústřední otázka?",
         "options": [
-          "pákový efekt",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Krok usnadňující další práci",
+          "Nejrychlejší libovolný úkol",
+          "Nejdelší seznam"
         ],
         "answer": 0,
-        "explanation": "Pojem k zopakování: pákový efekt"
+        "explanation": "Správná odpověď: Krok usnadňující další práci."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Ústřední otázka hledá jediný krok, jehož splnění usnadní nebo odstraní další práci. Dlouhodobé cíle lze propojit s dnešní prioritou pomocí postupného plánování.?",
+        "question": "Jak propojit cíle?",
         "options": [
-          "ústřední otázka",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Pouze náhodným výběrem",
+          "Bez dílčích kroků",
+          "Od dlouhodobého směru k dnešní akci"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: ústřední otázka"
+        "answer": 2,
+        "explanation": "Správná odpověď: Od dlouhodobého směru k dnešní akci."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Důležitou činnost chraň v kalendáři a omez multitasking. Autoři zdůrazňují i vytváření podpůrného prostředí a návyků.?",
+        "question": "Jak chránit prioritu?",
         "options": [
-          "časový blok",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Trvalým multitaskingem",
+          "Časovým blokem",
+          "Přidáním schůzek"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: časový blok"
+        "answer": 1,
+        "explanation": "Správná odpověď: Časovým blokem."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Jedna priorita je užitečná heuristika, nikoli pravidlo pro všechny situace. Bezpečnost, péče a provozní povinnosti vyžadují souběžnou pozornost.?",
+        "question": "Co je pákový efekt?",
         "options": [
-          "návyk",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Velký dopad vhodně zvoleného kroku",
+          "Pouze finanční dluh",
+          "Počet splněných úkolů"
         ],
         "answer": 0,
-        "explanation": "Pojem k zopakování: návyk"
+        "explanation": "Správná odpověď: Velký dopad vhodně zvoleného kroku."
       },
       {
-        "question": "Který pojem z knihy souvisí s tématem: Hledej krok, který nejvíce zjednoduší další postup.?",
+        "question": "Kdy jedna priorita nestačí?",
         "options": [
-          "dlouhodobý cíl",
-          "Zaručený úspěch bez úsilí",
-          "Nahrazení všech povinností náhodou"
+          "Nikdy",
+          "Pouze o víkendu",
+          "Při souběžných bezpečnostních povinnostech"
         ],
-        "answer": 0,
-        "explanation": "Pojem k zopakování: dlouhodobý cíl"
+        "answer": 2,
+        "explanation": "Správná odpověď: Při souběžných bezpečnostních povinnostech."
       }
     ],
     "status": "draft"
@@ -623,71 +623,621 @@
     "id": 11,
     "title": "Make Time",
     "author": "Jake Knapp a John Zeratsky",
-    "short": "Vyber denní prioritu a chraň pozornost.",
-    "category": "Osobní rozvoj"
+    "short": "Knapp a Zeratsky navrhují denní experiment se čtyřmi kroky: vybrat hlavní událost dne, chránit pozornost, doplňovat energii a večer vyhodnotit zkušenost. Cílem není stihnout více, ale věnovat čas tomu, co má význam.",
+    "category": "Osobní rozvoj",
+    "long": "Hlavní událost může být pracovní výsledek, rodinná aktivita nebo něco, co přináší radost. Autoři doporučují vyhradit jí konkrétní čas. Režim soustředění omezuje automatické kontroly telefonu a nekonečné informační proudy. Změna výchozího nastavení telefonu může být účinnější než opakované rozhodování. Energie souvisí s pohybem, spánkem, jídlem a odpočinkem. Večerní reflexe umožňuje zjistit, která taktika pomohla, a upravit další den. Nejde o povinnost používat všechny taktiky najednou.\n\nKritické hodnocení: Metoda vychází z praktických zkušeností autorů, nikoli z důkazu účinnosti celého systému. Směnný provoz a péče o děti omezují kontrolu nad kalendářem.",
+    "practice": "Naplánuj si hodinu na rodinnou hru, telefon nech mimo místnost a večer zhodnoť, zda se podařilo čas ochránit.",
+    "status": "draft",
+    "quiz": [
+      {
+        "question": "Co je Highlight?",
+        "options": [
+          "Seznam všech úkolů",
+          "Hlavní událost dne",
+          "Nejdelší schůzka"
+        ],
+        "answer": 1,
+        "explanation": "Správná odpověď: Hlavní událost dne."
+      },
+      {
+        "question": "Co řeší Laser?",
+        "options": [
+          "Ochranu pozornosti",
+          "Výběr stravy",
+          "Roční rozpočet"
+        ],
+        "answer": 0,
+        "explanation": "Správná odpověď: Ochranu pozornosti."
+      },
+      {
+        "question": "Co řeší Energize?",
+        "options": [
+          "Více oznámení",
+          "Pouze plánování",
+          "Péči o energii"
+        ],
+        "answer": 2,
+        "explanation": "Správná odpověď: Péči o energii."
+      },
+      {
+        "question": "Co je Reflect?",
+        "options": [
+          "Povinná meditace",
+          "Vyhodnocení zkušenosti",
+          "Zrušení priorit"
+        ],
+        "answer": 1,
+        "explanation": "Správná odpověď: Vyhodnocení zkušenosti."
+      },
+      {
+        "question": "Jak používat taktiky?",
+        "options": [
+          "Experimentovat a upravovat",
+          "Používat všechny povinně",
+          "Neměnit nic"
+        ],
+        "answer": 0,
+        "explanation": "Správná odpověď: Experimentovat a upravovat."
+      }
+    ]
   },
   {
     "id": 12,
     "title": "The War of Art",
     "author": "Steven Pressfield",
-    "short": "Tvůrčí odpor překonávej pravidelnou prací.",
-    "category": "Osobní rozvoj"
+    "short": "Pressfield používá pojem Odpor pro vnitřní překážky, které člověka odvádějí od tvůrčí práce. Protikladem je profesionální přístup: pravidelně pracovat i bez inspirace.",
+    "category": "Osobní rozvoj",
+    "long": "Odpor se podle autora projevuje odkládáním, racionalizací, strachem a rozptylováním. Profesionál přijímá, že nepohodlí je součástí práce, a neváže výkon pouze na náladu. Kniha přechází od praktické disciplíny k duchovně laděné představě inspirace. Tuto část lze číst jako metaforu, nikoli jako empirické vysvětlení tvořivosti. Důležitá je schopnost dokončit práci a přijmout nejistotu jejího přijetí.\n\nKritické hodnocení: Odpor není klinická diagnóza. Deprese, vyčerpání či poruchy pozornosti nelze automaticky vysvětlovat nedostatkem disciplíny.",
+    "practice": "Každý den věnuj dvacet minut rozepsanému projektu, aniž bys během této doby hodnotil kvalitu výsledku.",
+    "status": "draft",
+    "quiz": [
+      {
+        "question": "Co označuje Odpor?",
+        "options": [
+          "Kritiku zákazníka",
+          "Fyzickou sílu",
+          "Vnitřní překážky tvůrčí práce"
+        ],
+        "answer": 2,
+        "explanation": "Správná odpověď: Vnitřní překážky tvůrčí práce."
+      },
+      {
+        "question": "Jak jedná profesionál?",
+        "options": [
+          "Čeká na náladu",
+          "Pracuje pravidelně i bez inspirace",
+          "Vyhýbá se dokončení"
+        ],
+        "answer": 1,
+        "explanation": "Správná odpověď: Pracuje pravidelně i bez inspirace."
+      },
+      {
+        "question": "Jak se může Odpor projevit?",
+        "options": [
+          "Racionalizací odkladu",
+          "Pouze únavou svalů",
+          "Výhradně nedostatkem peněz"
+        ],
+        "answer": 0,
+        "explanation": "Správná odpověď: Racionalizací odkladu."
+      },
+      {
+        "question": "Jak číst duchovní část?",
+        "options": [
+          "Jako laboratorní důkaz",
+          "Jako klinickou diagnózu",
+          "Také jako metaforu inspirace"
+        ],
+        "answer": 2,
+        "explanation": "Správná odpověď: Také jako metaforu inspirace."
+      },
+      {
+        "question": "Co metoda nenahrazuje?",
+        "options": [
+          "Pravidelnou práci",
+          "Péči při zdravotních potížích",
+          "Dokončení projektu"
+        ],
+        "answer": 1,
+        "explanation": "Správná odpověď: Péči při zdravotních potížích."
+      }
+    ]
   },
   {
     "id": 13,
     "title": "So Good They Can't Ignore You",
     "author": "Cal Newport",
-    "short": "Buduj vzácné dovednosti místo čekání na ideální vášeň.",
-    "category": "Osobní rozvoj"
+    "short": "Newport zpochybňuje radu nejprve najít vášeň a potom kariéru. Zdůrazňuje budování vzácných a hodnotných schopností, které mohou postupně přinést autonomii a smysluplnou práci.",
+    "category": "Osobní rozvoj",
+    "long": "Kariérní kapitál tvoří dovednosti, za něž jsou lidé ochotni nabídnout příležitosti. Řemeslnický přístup se ptá, jakou hodnotu člověk vytváří. Cílený trénink vyžaduje práci na slabinách a zpětnou vazbu. Autonomii je vhodné získávat na základě dostatečného kapitálu; předčasný odchod do nezávislé práce může být riskantní. Smysluplná mise může vzniknout z odbornosti a malých experimentů na hranici oboru.\n\nKritické hodnocení: Vášeň a schopnosti se nevylučují. Příležitosti závisejí také na trhu, zdraví a ekonomickém zázemí.",
+    "practice": "Vyber jednu specializovanou profesní dovednost, vytvoř ukázkový projekt a požádej zkušeného kolegu o konkrétní zpětnou vazbu.",
+    "status": "draft",
+    "quiz": [
+      {
+        "question": "Co je kariérní kapitál?",
+        "options": [
+          "Vzácné hodnotné dovednosti",
+          "Pouze výše mzdy",
+          "Počet koníčků"
+        ],
+        "answer": 0,
+        "explanation": "Správná odpověď: Vzácné hodnotné dovednosti."
+      },
+      {
+        "question": "Na co se ptá řemeslnický přístup?",
+        "options": [
+          "Jak se vyhnout učení",
+          "Jak získat titul bez praxe",
+          "Jakou hodnotu vytvářím"
+        ],
+        "answer": 2,
+        "explanation": "Správná odpověď: Jakou hodnotu vytvářím."
+      },
+      {
+        "question": "Co podporuje cílený trénink?",
+        "options": [
+          "Opakování pouze snadného",
+          "Zpětná vazba na slabiny",
+          "Náhodné střídání oborů"
+        ],
+        "answer": 1,
+        "explanation": "Správná odpověď: Zpětná vazba na slabiny."
+      },
+      {
+        "question": "Kdy je autonomie udržitelnější?",
+        "options": [
+          "S dostatečným kariérním kapitálem",
+          "Vždy bez přípravy",
+          "Pouze po výpovědi"
+        ],
+        "answer": 0,
+        "explanation": "Správná odpověď: S dostatečným kariérním kapitálem."
+      },
+      {
+        "question": "Jak hledat misi?",
+        "options": [
+          "Čekáním na jistotu",
+          "Kopírováním cizí kariéry",
+          "Odborností a malými experimenty"
+        ],
+        "answer": 2,
+        "explanation": "Správná odpověď: Odborností a malými experimenty."
+      }
+    ]
   },
   {
     "id": 14,
     "title": "Range",
     "author": "David Epstein",
-    "short": "Široké zkušenosti pomáhají řešit nové problémy.",
-    "category": "Osobní rozvoj"
+    "short": "Epstein ukazuje, že široká zkušenost a pozdější specializace mohou být výhodné zejména v nepředvídatelných oborech. Neexistuje jediná správná cesta k odbornosti.",
+    "category": "Osobní rozvoj",
+    "long": "Autor odlišuje prostředí s jasnými pravidly a rychlou zpětnou vazbou od prostředí, kde se pravidla mění a důsledky jsou nejasné. Zkoušení různých oblastí pomáhá nalézt vhodné zaměření. Přenos principů mezi obory a analogické uvažování mohou podpořit řešení nových problémů. Obtížnější učení někdy zlepšuje dlouhodobé zapamatování, i když krátkodobý výkon vypadá hůře. Specializace má nadále hodnotu, zvláště tam, kde je potřebná hluboká technická znalost.\n\nKritické hodnocení: Příklady úspěšných lidí mohou podléhat výběrovému zkreslení. Široký rozhled není náhradou odborné kvalifikace.",
+    "practice": "Při řešení výrobního problému porovnej postupy z jiné technologie a ověř analogii na bezpečném experimentu.",
+    "status": "draft",
+    "quiz": [
+      {
+        "question": "Kde pomáhá široký rozhled?",
+        "options": [
+          "Pouze v úlohách s pevnými pravidly",
+          "V proměnlivých problémech",
+          "Nikde"
+        ],
+        "answer": 1,
+        "explanation": "Správná odpověď: V proměnlivých problémech."
+      },
+      {
+        "question": "Co je přenos učení?",
+        "options": [
+          "Použití principu v jiné situaci",
+          "Mechanické kopírování bez ověření",
+          "Zapomenutí dovednosti"
+        ],
+        "answer": 0,
+        "explanation": "Správná odpověď: Použití principu v jiné situaci."
+      },
+      {
+        "question": "Proč zkoušet různé oblasti?",
+        "options": [
+          "Vyhnout se veškeré odbornosti",
+          "Zaručit rychlý úspěch",
+          "Hledat vhodné zaměření"
+        ],
+        "answer": 2,
+        "explanation": "Správná odpověď: Hledat vhodné zaměření."
+      },
+      {
+        "question": "Co může zlepšit obtížnější učení?",
+        "options": [
+          "Vždy okamžitý výkon",
+          "Dlouhodobé zapamatování",
+          "Nulovou chybovost"
+        ],
+        "answer": 1,
+        "explanation": "Správná odpověď: Dlouhodobé zapamatování."
+      },
+      {
+        "question": "Co široký rozhled nenahrazuje?",
+        "options": [
+          "Potřebnou kvalifikaci",
+          "Zvídavost",
+          "Analogie"
+        ],
+        "answer": 0,
+        "explanation": "Správná odpověď: Potřebnou kvalifikaci."
+      }
+    ]
   },
   {
     "id": 15,
     "title": "Grit",
     "author": "Angela Duckworth",
-    "short": "Dlouhodobá vytrvalost a zájem podporují rozvoj.",
-    "category": "Osobní rozvoj"
+    "short": "Duckworth popisuje houževnatost jako kombinaci dlouhodobého zájmu a vytrvalosti. Samotný talent podle ní nevysvětluje všechny rozdíly ve výsledcích.",
+    "category": "Osobní rozvoj",
+    "long": "Autorka zdůrazňuje úsilí při rozvoji dovedností i jejich následném využití. Dlouhodobý směr pomáhá organizovat dílčí cíle. Houževnatost podporuje zájem, cílené procvičování, pocit smyslu a naděje. Cílený trénink vyžaduje konkrétní slabinu, soustředění a zpětnou vazbu. Podpůrné prostředí může usnadnit vytrvalost. Dílčí postupy lze změnit, aniž člověk opustí vyšší cíl.\n\nKritické hodnocení: Výzkum houževnatosti ukazuje překryv se svědomitostí a omezenou dodatečnou predikční hodnotu. Vytrvalost není vždy správná; někdy je rozumné změnit cíl.",
+    "practice": "Stanov si půlroční vzdělávací cíl a každý týden vyhodnoť jednu konkrétní dovednost.",
+    "status": "draft",
+    "quiz": [
+      {
+        "question": "Co tvoří grit?",
+        "options": [
+          "Talent a štěstí",
+          "Rychlost a síla",
+          "Dlouhodobý zájem a vytrvalost"
+        ],
+        "answer": 2,
+        "explanation": "Správná odpověď: Dlouhodobý zájem a vytrvalost."
+      },
+      {
+        "question": "Co vyžaduje cílený trénink?",
+        "options": [
+          "Pouze čas",
+          "Konkrétní slabinu a zpětnou vazbu",
+          "Vyhýbání se chybám"
+        ],
+        "answer": 1,
+        "explanation": "Správná odpověď: Konkrétní slabinu a zpětnou vazbu."
+      },
+      {
+        "question": "Jak pracovat s dílčími cíli?",
+        "options": [
+          "Upravovat je podle vyššího směru",
+          "Nikdy je neměnit",
+          "Nemít žádné"
+        ],
+        "answer": 0,
+        "explanation": "Správná odpověď: Upravovat je podle vyššího směru."
+      },
+      {
+        "question": "Co může podpořit vytrvalost?",
+        "options": [
+          "Pouze trest",
+          "Izolace",
+          "Smysl a podpůrné prostředí"
+        ],
+        "answer": 2,
+        "explanation": "Správná odpověď: Smysl a podpůrné prostředí."
+      },
+      {
+        "question": "Kdy změnit cíl?",
+        "options": [
+          "Nikdy",
+          "Když další úsilí nedává smysl",
+          "Při každé drobné chybě"
+        ],
+        "answer": 1,
+        "explanation": "Správná odpověď: Když další úsilí nedává smysl."
+      }
+    ]
   },
   {
     "id": 16,
     "title": "Myšlení rychlé a pomalé",
     "author": "Daniel Kahneman",
-    "short": "Intuitivní úsudek je rychlý, ale náchylný ke zkreslení.",
-    "category": "Psychologie"
+    "short": "Kahneman představuje dva způsoby uvažování: rychlé automatické úsudky a pomalejší úsilné zpracování. Intuice je užitečná, ale může vytvářet systematické chyby.",
+    "category": "Psychologie",
+    "long": "Systémy 1 a 2 jsou vysvětlující modely, nikoli anatomické části mozku. Dostupnost vzpomínek ovlivňuje odhad četnosti; ukotvení může posunout odhad k počáteční hodnotě. Reprezentativnost vede k přehlížení základních četností. Prospektová teorie popisuje rozhodování vzhledem k referenčnímu bodu, citlivost na ztráty a nelineární vážení pravděpodobností. Plánovací omyl lze omezit porovnáním s výsledky podobných projektů. Autor také rozlišuje prožívané a zapamatované hodnocení zkušenosti.\n\nKritické hodnocení: Některé studie citované v knize, zejména části výzkumu sociálního primingu, mají problémy s replikací. Intuice odborníků může být kvalitní v prostředí se spolehlivou zpětnou vazbou.",
+    "practice": "Při odhadu délky zakázky použij údaje z podobných dokončených zakázek, ne pouze optimistický plán.",
+    "status": "draft",
+    "quiz": [
+      {
+        "question": "Co je systém 1?",
+        "options": [
+          "Rychlé automatické uvažování",
+          "Anatomická část mozku",
+          "Výhradně výpočetní myšlení"
+        ],
+        "answer": 0,
+        "explanation": "Správná odpověď: Rychlé automatické uvažování."
+      },
+      {
+        "question": "Co je ukotvení?",
+        "options": [
+          "Přesné měření rizika",
+          "Zapomenutí informace",
+          "Vliv počáteční hodnoty na odhad"
+        ],
+        "answer": 2,
+        "explanation": "Správná odpověď: Vliv počáteční hodnoty na odhad."
+      },
+      {
+        "question": "Co je dostupnost?",
+        "options": [
+          "Výpočet všech četností",
+          "Odhad podle snadno vybavených příkladů",
+          "Náhodná volba"
+        ],
+        "answer": 1,
+        "explanation": "Správná odpověď: Odhad podle snadno vybavených příkladů."
+      },
+      {
+        "question": "Jak omezit plánovací omyl?",
+        "options": [
+          "Porovnat podobné minulé projekty",
+          "Věřit pouze vlastnímu plánu",
+          "Ignorovat zpoždění"
+        ],
+        "answer": 0,
+        "explanation": "Správná odpověď: Porovnat podobné minulé projekty."
+      },
+      {
+        "question": "Co popisuje prospektová teorie?",
+        "options": [
+          "Dokonalou racionalitu",
+          "Anatomii mozku",
+          "Rozhodování vzhledem k referenčnímu bodu"
+        ],
+        "answer": 2,
+        "explanation": "Správná odpověď: Rozhodování vzhledem k referenčnímu bodu."
+      }
+    ]
   },
   {
     "id": 17,
     "title": "Vliv",
     "author": "Robert Cialdini",
-    "short": "Sociální pravidla ovlivňují naše rozhodování.",
-    "category": "Psychologie"
+    "short": "Cialdini vysvětluje, proč lidé souhlasí s požadavky pomocí běžných sociálních vodítek. Tato vodítka šetří čas, ale lze je zneužít.",
+    "category": "Psychologie",
+    "long": "Klasické principy zahrnují reciprocitu, závazek a konzistenci, sociální důkaz, sympatie, autoritu a nedostatek. Novější vydání přidávají jednotu, tedy pocit sdílené identity. Dar může vyvolat pocit závazku; popularita nabídky může působit jako důkaz kvality; časový limit může zvýšit její přitažlivost. Principy je vhodné rozpoznávat a posuzovat, zda vodítko skutečně souvisí s kvalitou rozhodnutí. Etické přesvědčování nespočívá ve vytváření falešné autority nebo umělého nedostatku.\n\nKritické hodnocení: Účinky závisí na situaci a kultuře. Principy nejsou univerzálními tlačítky, která zaručují souhlas.",
+    "practice": "Před nákupem ve slevě ověř běžnou cenu a zvaž, zda bys výrobek koupil i bez časového limitu.",
+    "status": "draft",
+    "quiz": [
+      {
+        "question": "Co je reciprocita?",
+        "options": [
+          "Strach z nedostatku",
+          "Tendence oplácet laskavost",
+          "Napodobování davu"
+        ],
+        "answer": 1,
+        "explanation": "Správná odpověď: Tendence oplácet laskavost."
+      },
+      {
+        "question": "Co je sociální důkaz?",
+        "options": [
+          "Orientace podle chování ostatních",
+          "Ověřená kvalifikace odborníka",
+          "Vlastní předchozí závazek"
+        ],
+        "answer": 0,
+        "explanation": "Správná odpověď: Orientace podle chování ostatních."
+      },
+      {
+        "question": "Jak působí nedostatek?",
+        "options": [
+          "Zaručuje kvalitu",
+          "Odstraňuje emoce",
+          "Může zvýšit vnímanou přitažlivost"
+        ],
+        "answer": 2,
+        "explanation": "Správná odpověď: Může zvýšit vnímanou přitažlivost."
+      },
+      {
+        "question": "Co znamená konzistence?",
+        "options": [
+          "Vždy měnit názor",
+          "Snaha jednat v souladu se závazkem",
+          "Následovat pouze autoritu"
+        ],
+        "answer": 1,
+        "explanation": "Správná odpověď: Snaha jednat v souladu se závazkem."
+      },
+      {
+        "question": "Co je etické přesvědčování?",
+        "options": [
+          "Pravdivé používání relevantních vodítek",
+          "Falešný časový limit",
+          "Vymyšlené recenze"
+        ],
+        "answer": 0,
+        "explanation": "Správná odpověď: Pravdivé používání relevantních vodítek."
+      }
+    ]
   },
   {
     "id": 18,
     "title": "Nastavení mysli",
     "author": "Carol Dweck",
-    "short": "Schopnosti lze rozvíjet učením a vhodnou zpětnou vazbou.",
-    "category": "Psychologie"
+    "short": "Dweck rozlišuje přesvědčení o neměnnosti schopností a přesvědčení, že schopnosti lze rozvíjet. Druhé může podpořit ochotu učit se z chyb.",
+    "category": "Psychologie",
+    "long": "Fixní nastavení může vést k vyhýbání se výzvám, pokud neúspěch ohrožuje obraz vlastní schopnosti. Růstové nastavení zdůrazňuje učení, účinné strategie, pomoc a zpětnou vazbu. Chvála by neměla být omezena na vrozený talent ani na samotnou snahu bez výsledku. Člověk může mít odlišné nastavení v různých oblastech. Cílem není popírat rozdíly ve schopnostech, ale hledat možnosti rozvoje.\n\nKritické hodnocení: Intervence růstového nastavení mají v průměru často malé a proměnlivé účinky. Samotné přesvědčení nenahradí kvalitní výuku a prostředky.",
+    "practice": "Dítěti po chybě v matematice pomoz najít jiný postup a ocenit konkrétní zlepšení.",
+    "status": "draft",
+    "quiz": [
+      {
+        "question": "Co je růstové nastavení?",
+        "options": [
+          "Víra v neměnnost schopností",
+          "Popření všech rozdílů",
+          "Přesvědčení o možnosti rozvoje"
+        ],
+        "answer": 2,
+        "explanation": "Správná odpověď: Přesvědčení o možnosti rozvoje."
+      },
+      {
+        "question": "Jak reagovat na chybu?",
+        "options": [
+          "Považovat ji za důkaz neschopnosti",
+          "Hledat lepší strategii",
+          "Ignorovat výsledek"
+        ],
+        "answer": 1,
+        "explanation": "Správná odpověď: Hledat lepší strategii."
+      },
+      {
+        "question": "Co vhodně ocenit?",
+        "options": [
+          "Konkrétní strategii a pokrok",
+          "Pouze vrozený talent",
+          "Každou snahu bez ohledu na postup"
+        ],
+        "answer": 0,
+        "explanation": "Správná odpověď: Konkrétní strategii a pokrok."
+      },
+      {
+        "question": "Může se nastavení lišit podle oblasti?",
+        "options": [
+          "Ne, je vždy stejné",
+          "Pouze u dětí",
+          "Ano"
+        ],
+        "answer": 2,
+        "explanation": "Správná odpověď: Ano."
+      },
+      {
+        "question": "Co přesvědčení nenahradí?",
+        "options": [
+          "Ochotu učit se",
+          "Kvalitní výuku a prostředky",
+          "Zpětnou vazbu"
+        ],
+        "answer": 1,
+        "explanation": "Správná odpověď: Kvalitní výuku a prostředky."
+      }
+    ]
   },
   {
     "id": 19,
     "title": "Flow",
     "author": "Mihaly Csikszentmihalyi",
-    "short": "Pohlcení činností podporuje rovnováha výzvy a schopností.",
-    "category": "Psychologie"
+    "short": "Csikszentmihalyi popisuje optimální prožitek, při němž je člověk hluboce zaujat činností. Typická je soustředěnost, jasný směr a změněné vnímání času.",
+    "category": "Psychologie",
+    "long": "Flow podporuje přiměřený vztah mezi náročností úkolu a schopnostmi, jasné cíle a dostupná zpětná vazba. Příliš snadný úkol může nudit, příliš obtížný vyvolávat úzkost. Při hlubokém zaujetí ustupuje sebereflexe a činnost může být odměnou sama o sobě. Autor zkoumá tento stav v práci, sportu, umění i každodenním životě. Úprava náročnosti a odstranění vyrušení mohou vytvářet příznivé podmínky.\n\nKritické hodnocení: Flow není zárukou kvality ani morální hodnoty činnosti. Ne každá důležitá povinnost může být příjemně pohlcující.",
+    "practice": "Při učení programování zvol úlohu o něco náročnější než poslední zvládnutý příklad a průběžně testuj výsledek.",
+    "status": "draft",
+    "quiz": [
+      {
+        "question": "Co podporuje flow?",
+        "options": [
+          "Přiměřená výzva a schopnosti",
+          "Trvalé vyrušování",
+          "Úkol bez cíle"
+        ],
+        "answer": 0,
+        "explanation": "Správná odpověď: Přiměřená výzva a schopnosti."
+      },
+      {
+        "question": "Co může způsobit příliš snadný úkol?",
+        "options": [
+          "Vždy flow",
+          "Vždy úzkost",
+          "Nudu"
+        ],
+        "answer": 2,
+        "explanation": "Správná odpověď: Nudu."
+      },
+      {
+        "question": "Proč je důležitá zpětná vazba?",
+        "options": [
+          "Odstraňuje potřebu cíle",
+          "Ukazuje průběh činnosti",
+          "Zaručuje odměnu"
+        ],
+        "answer": 1,
+        "explanation": "Správná odpověď: Ukazuje průběh činnosti."
+      },
+      {
+        "question": "Co je autotelická činnost?",
+        "options": [
+          "Činnost odměňující sama o sobě",
+          "Pouze placená práce",
+          "Povinná rutina"
+        ],
+        "answer": 0,
+        "explanation": "Správná odpověď: Činnost odměňující sama o sobě."
+      },
+      {
+        "question": "Zaručuje flow kvalitu výsledku?",
+        "options": [
+          "Ano vždy",
+          "Pouze při sportu",
+          "Ne"
+        ],
+        "answer": 2,
+        "explanation": "Správná odpověď: Ne."
+      }
+    ]
   },
   {
     "id": 20,
     "title": "Emoční inteligence",
     "author": "Daniel Goleman",
-    "short": "Rozpoznávání a regulace emocí pomáhá vztahům.",
-    "category": "Psychologie"
+    "short": "Goleman popularizuje význam rozpoznávání emocí, jejich regulace, motivace, empatie a sociálních schopností. Tyto dovednosti mohou ovlivnit vztahy i pracovní jednání.",
+    "category": "Psychologie",
+    "long": "Emoce nesou informace o potřebách a situaci. Sebeuvědomění umožňuje pojmenovat vlastní reakci; regulace znamená volit vhodné jednání, nikoli emoce potlačovat. Empatie pomáhá porozumět druhým, ale neznamená automatický souhlas. Sociální dovednosti zahrnují komunikaci a zvládání konfliktů. Kniha propojuje psychologické a neurobiologické poznatky své doby s příklady ze škol a pracovišť.\n\nKritické hodnocení: Golemanův široký model se překrývá s osobností a motivací. Silná tvrzení o nadřazenosti emoční inteligence nad IQ nelze zobecnit na všechny výsledky.",
+    "practice": "Při konfliktu pojmenuj vlastní emoci, ověř pohled druhého a teprve potom navrhni řešení.",
+    "status": "draft",
+    "quiz": [
+      {
+        "question": "Co je sebeuvědomění?",
+        "options": [
+          "Potlačení všech emocí",
+          "Rozpoznání vlastní emoce",
+          "Odhad cizího IQ"
+        ],
+        "answer": 1,
+        "explanation": "Správná odpověď: Rozpoznání vlastní emoce."
+      },
+      {
+        "question": "Co znamená regulace?",
+        "options": [
+          "Volit vhodnou reakci",
+          "Necítit nic",
+          "Jednat podle každého impulzu"
+        ],
+        "answer": 0,
+        "explanation": "Správná odpověď: Volit vhodnou reakci."
+      },
+      {
+        "question": "Co je empatie?",
+        "options": [
+          "Povinný souhlas",
+          "Převzetí jeho rozhodnutí",
+          "Porozumění perspektivě druhého"
+        ],
+        "answer": 2,
+        "explanation": "Správná odpověď: Porozumění perspektivě druhého."
+      },
+      {
+        "question": "Co patří mezi sociální dovednosti?",
+        "options": [
+          "Pouze technická znalost",
+          "Komunikace a řešení konfliktů",
+          "Vyhýbání se všem lidem"
+        ],
+        "answer": 1,
+        "explanation": "Správná odpověď: Komunikace a řešení konfliktů."
+      },
+      {
+        "question": "Jak hodnotit vztah EQ a IQ?",
+        "options": [
+          "Záleží na výsledku a kontextu",
+          "EQ vždy rozhoduje více",
+          "IQ nikdy nehraje roli"
+        ],
+        "answer": 0,
+        "explanation": "Správná odpověď: Záleží na výsledku a kontextu."
+      }
+    ]
   },
   {
     "id": 21,
