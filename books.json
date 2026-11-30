@@ -3,15 +3,45 @@
     "id": 1,
     "title": "Atomové návyky",
     "author": "James Clear",
-    "short": "Malé změny se kumulují; uprav prostředí a navazuj nový návyk na existující.",
-    "category": "Osobní rozvoj"
+    "short": "James Clear vysvětluje změnu chování jako výsledek systému, nikoli jednorázového rozhodnutí. Drobné návyky mají v dlouhém období kumulativní účinek. Důležitá je také identita: místo soustředění pouze na výsledek se člověk učí jednat jako osoba, kterou chce být.",
+    "category": "Osobní rozvoj",
+    "long": "Autor rozlišuje čtyři fáze návyku: podnět, touhu, reakci a odměnu. Pro budování žádoucího chování doporučuje učinit podnět zřejmým, činnost přitažlivou, provedení snadným a výsledek uspokojivým. U nežádoucích návyků lze tyto principy obrátit.\n\nProstředí může změnu usnadnit více než samotná vůle. Připravené sportovní oblečení snižuje tření před cvičením. Novou činnost lze připojit k již zavedené rutině. Pravidlo dvou minut pomáhá začít velmi malou verzí návyku.\n\nSledování návyků poskytuje zpětnou vazbu, ale nemá se stát cílem samo o sobě. Jedno vynechání nemusí znamenat konec změny. Důležitější je návrat k systému. Přístup není zárukou konkrétního výsledku a nezohledňuje všechny zdravotní či sociální překážky.",
+    "practice": "Po ranní kávě si přečti jednu stránku knihy. Knihu připrav večer na stůl.",
+    "quiz": [
+      {
+        "question": "Co pomáhá zahájit nový návyk?",
+        "options": [
+          "Zvýšit počet překážek",
+          "Zmenšit první krok",
+          "Čekat na ideální motivaci"
+        ],
+        "answer": 1,
+        "explanation": "Zmenšit první krok"
+      }
+    ],
+    "status": "draft"
   },
   {
     "id": 2,
     "title": "Hluboká práce",
     "author": "Cal Newport",
-    "short": "Soustředěná práce bez vyrušení zvyšuje hodnotu výsledků.",
-    "category": "Osobní rozvoj"
+    "short": "Cal Newport označuje hlubokou práci za soustředěnou činnost bez rozptylování, která využívá schopnosti člověka na hranici jejich možností. Odlišuje ji od povrchních úkolů, například rutinní komunikace.",
+    "category": "Osobní rozvoj",
+    "long": "Kniha argumentuje, že schopnost rychle se učit složité věci a vytvářet kvalitní výsledky je cenná. Neustálé přepínání pozornosti může snižovat výkon. Autor proto doporučuje plánovat souvislé bloky práce a vytvořit rituál určující místo, délku a pravidla soustředění.\n\nNewport popisuje různé režimy hluboké práce podle možností člověka. Není nutné izolovat se celý den: pravidelný časový blok může být praktičtější. Doporučuje také trénovat toleranci nudy, hodnotit digitální nástroje podle jejich skutečného přínosu a omezovat povrchní činnosti.\n\nNe každá profese umožňuje dlouhou izolaci. Komunikace a spolupráce mohou být stejně nezbytné jako individuální soustředění. Smyslem je rozlišovat druhy práce a chránit čas na náročné úkoly.",
+    "practice": "Vyhraď 45 minut na jediný náročný úkol a vypni oznámení.",
+    "quiz": [
+      {
+        "question": "Co charakterizuje hlubokou práci?",
+        "options": [
+          "Časté přepínání úkolů",
+          "Soustředění bez vyrušení",
+          "Neustálá dostupnost"
+        ],
+        "answer": 1,
+        "explanation": "Soustředění bez vyrušení"
+      }
+    ],
+    "status": "draft"
   },
   {
     "id": 3,
@@ -213,8 +243,23 @@
     "id": 31,
     "title": "Psychologie peněz",
     "author": "Morgan Housel",
-    "short": "Finanční výsledky závisejí i na chování a trpělivosti.",
-    "category": "Finance a investování"
+    "short": "Morgan Housel zdůrazňuje, že finanční úspěch není pouze otázkou znalostí matematiky. Významnou roli hraje chování, zkušenosti, schopnost zvládat nejistotu a dlouhodobě dodržovat vlastní strategii.",
+    "category": "Finance a investování",
+    "long": "Lidé mají odlišné zkušenosti s ekonomikou, a proto mohou stejná rizika vnímat různě. Housel upozorňuje na roli štěstí a rizika: z jednotlivých úspěchů nelze automaticky vyvozovat univerzální pravidla.\n\nSložené úročení potřebuje čas. Udržení majetku však vyžaduje jiné schopnosti než jeho získání, zejména rezervu a schopnost přežít nepříznivé období. Autor odlišuje viditelné utrácení od skutečného bohatství, které představují nevyčerpané prostředky a svoboda rozhodování.\n\nRozumný plán může být praktičtější než matematicky optimální strategie, kterou investor psychicky nezvládne. Rezerva na chyby pomáhá reagovat na nepředvídatelné události. Kniha nenabízí spolehlivou metodu předpovídání trhu; soustředí se na dlouhodobé finanční chování.",
+    "practice": "Stanov si rezervu a investiční horizont před nákupem rizikového aktiva.",
+    "quiz": [
+      {
+        "question": "Proč je důležitá rezerva na chyby?",
+        "options": [
+          "Zaručuje výnos",
+          "Pomáhá přežít nejistotu",
+          "Odstraňuje kolísání trhu"
+        ],
+        "answer": 1,
+        "explanation": "Pomáhá přežít nejistotu"
+      }
+    ],
+    "status": "draft"
   },
   {
     "id": 32,
