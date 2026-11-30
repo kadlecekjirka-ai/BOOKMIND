@@ -3,20 +3,60 @@
     "id": 1,
     "title": "Atomové návyky",
     "author": "James Clear",
-    "short": "James Clear vysvětluje změnu chování jako výsledek systému, nikoli jednorázového rozhodnutí. Drobné návyky mají v dlouhém období kumulativní účinek. Důležitá je také identita: místo soustředění pouze na výsledek se člověk učí jednat jako osoba, kterou chce být.",
+    "short": "Změna začíná prostředím a opakováním, nikoli pouhým předsevzetím.\n\nClear spojuje identitu s každodenním jednáním. Malý splněný úkol je důkazem směru, kterým se člověk vydává.\n\nČtyři fáze návyku jsou podnět, touha, reakce a odměna. Žádoucí jednání usnadní viditelné připomenutí, přitažlivost, nízká náročnost a bezprostřední uspokojení. Nežádoucí návyk lze oslabit opačným postupem.",
     "category": "Osobní rozvoj",
-    "long": "Autor rozlišuje čtyři fáze návyku: podnět, touhu, reakci a odměnu. Pro budování žádoucího chování doporučuje učinit podnět zřejmým, činnost přitažlivou, provedení snadným a výsledek uspokojivým. U nežádoucích návyků lze tyto principy obrátit.\n\nProstředí může změnu usnadnit více než samotná vůle. Připravené sportovní oblečení snižuje tření před cvičením. Novou činnost lze připojit k již zavedené rutině. Pravidlo dvou minut pomáhá začít velmi malou verzí návyku.\n\nSledování návyků poskytuje zpětnou vazbu, ale nemá se stát cílem samo o sobě. Jedno vynechání nemusí znamenat konec změny. Důležitější je návrat k systému. Přístup není zárukou konkrétního výsledku a nezohledňuje všechny zdravotní či sociální překážky.",
-    "practice": "Po ranní kávě si přečti jednu stránku knihy. Knihu připrav večer na stůl.",
+    "long": "Clear spojuje identitu s každodenním jednáním. Malý splněný úkol je důkazem směru, kterým se člověk vydává.\n\nČtyři fáze návyku jsou podnět, touha, reakce a odměna. Žádoucí jednání usnadní viditelné připomenutí, přitažlivost, nízká náročnost a bezprostřední uspokojení. Nežádoucí návyk lze oslabit opačným postupem.\n\nZačni dvouminutovou verzí činnosti. Připoj ji k existující rutině a sleduj pravidelnost, ne dokonalost.\n\nPraktický příklad: Po kávě otevři učebnici a přečti jednu stránku.\n\nKritické hodnocení: Návyk není řešením všech překážek; zdraví, prostředky a pracovní podmínky také rozhodují. Metafora procentního růstu není předpovědí skutečného výkonu.",
+    "practice": "Po kávě otevři učebnici a přečti jednu stránku.",
     "quiz": [
       {
-        "question": "Co pomáhá zahájit nový návyk?",
+        "question": "Který pojem z knihy souvisí s tématem: Clear spojuje identitu s každodenním jednáním. Malý splněný úkol je důkazem směru, kterým se člověk vydává.?",
         "options": [
-          "Zvýšit počet překážek",
-          "Zmenšit první krok",
-          "Čekat na ideální motivaci"
+          "identita",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
         ],
-        "answer": 1,
-        "explanation": "Zmenšit první krok"
+        "answer": 0,
+        "explanation": "Pojem k zopakování: identita"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Čtyři fáze návyku jsou podnět, touha, reakce a odměna. Žádoucí jednání usnadní viditelné připomenutí, přitažlivost, nízká náročnost a bezprostřední uspokojení. Nežádoucí návyk lze oslabit opačným postupem.?",
+        "options": [
+          "prostředí",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: prostředí"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Začni dvouminutovou verzí činnosti. Připoj ji k existující rutině a sleduj pravidelnost, ne dokonalost.?",
+        "options": [
+          "dvouminutový začátek",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: dvouminutový začátek"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Návyk není řešením všech překážek; zdraví, prostředky a pracovní podmínky také rozhodují. Metafora procentního růstu není předpovědí skutečného výkonu.?",
+        "options": [
+          "podnět",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: podnět"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Změna začíná prostředím a opakováním, nikoli pouhým předsevzetím.?",
+        "options": [
+          "návrat po vynechání",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: návrat po vynechání"
       }
     ],
     "status": "draft"
@@ -25,20 +65,60 @@
     "id": 2,
     "title": "Hluboká práce",
     "author": "Cal Newport",
-    "short": "Cal Newport označuje hlubokou práci za soustředěnou činnost bez rozptylování, která využívá schopnosti člověka na hranici jejich možností. Odlišuje ji od povrchních úkolů, například rutinní komunikace.",
+    "short": "Náročná práce potřebuje chráněnou pozornost.\n\nNewport odlišuje činnosti vyžadující intenzivní myšlení od rutinních povinností. Schopnost soustředit se považuje za trénovatelnou.\n\nPravidelné bloky soustředění, plánování přestávek a omezení přepínání mezi úkoly pomáhají vytvořit pracovní režim. Digitální nástroje posuzuj podle jejich přínosu, ne podle samotné dostupnosti.",
     "category": "Osobní rozvoj",
-    "long": "Kniha argumentuje, že schopnost rychle se učit složité věci a vytvářet kvalitní výsledky je cenná. Neustálé přepínání pozornosti může snižovat výkon. Autor proto doporučuje plánovat souvislé bloky práce a vytvořit rituál určující místo, délku a pravidla soustředění.\n\nNewport popisuje různé režimy hluboké práce podle možností člověka. Není nutné izolovat se celý den: pravidelný časový blok může být praktičtější. Doporučuje také trénovat toleranci nudy, hodnotit digitální nástroje podle jejich skutečného přínosu a omezovat povrchní činnosti.\n\nNe každá profese umožňuje dlouhou izolaci. Komunikace a spolupráce mohou být stejně nezbytné jako individuální soustředění. Smyslem je rozlišovat druhy práce a chránit čas na náročné úkoly.",
-    "practice": "Vyhraď 45 minut na jediný náročný úkol a vypni oznámení.",
+    "long": "Newport odlišuje činnosti vyžadující intenzivní myšlení od rutinních povinností. Schopnost soustředit se považuje za trénovatelnou.\n\nPravidelné bloky soustředění, plánování přestávek a omezení přepínání mezi úkoly pomáhají vytvořit pracovní režim. Digitální nástroje posuzuj podle jejich přínosu, ne podle samotné dostupnosti.\n\nStanov předem výsledek pracovního bloku, připrav podklady a odlož komunikaci na dohodnutý čas. Trénuj schopnost nevytahovat telefon při každé chvíli nudy.\n\nPraktický příklad: Na 45 minut vypni oznámení a dokonči jedinou část projektu.\n\nKritické hodnocení: Ne všechny profese umožňují izolaci. Koncentrace nesmí vytlačit potřebnou komunikaci, odpočinek ani bezpečnost.",
+    "practice": "Na 45 minut vypni oznámení a dokonči jedinou část projektu.",
     "quiz": [
       {
-        "question": "Co charakterizuje hlubokou práci?",
+        "question": "Který pojem z knihy souvisí s tématem: Newport odlišuje činnosti vyžadující intenzivní myšlení od rutinních povinností. Schopnost soustředit se považuje za trénovatelnou.?",
         "options": [
-          "Časté přepínání úkolů",
-          "Soustředění bez vyrušení",
-          "Neustálá dostupnost"
+          "hluboká práce",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
         ],
-        "answer": 1,
-        "explanation": "Soustředění bez vyrušení"
+        "answer": 0,
+        "explanation": "Pojem k zopakování: hluboká práce"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Pravidelné bloky soustředění, plánování přestávek a omezení přepínání mezi úkoly pomáhají vytvořit pracovní režim. Digitální nástroje posuzuj podle jejich přínosu, ne podle samotné dostupnosti.?",
+        "options": [
+          "povrchní práce",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: povrchní práce"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Stanov předem výsledek pracovního bloku, připrav podklady a odlož komunikaci na dohodnutý čas. Trénuj schopnost nevytahovat telefon při každé chvíli nudy.?",
+        "options": [
+          "časový blok",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: časový blok"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Ne všechny profese umožňují izolaci. Koncentrace nesmí vytlačit potřebnou komunikaci, odpočinek ani bezpečnost.?",
+        "options": [
+          "digitální rozptylování",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: digitální rozptylování"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Náročná práce potřebuje chráněnou pozornost.?",
+        "options": [
+          "odpočinek",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: odpočinek"
       }
     ],
     "status": "draft"
@@ -47,57 +127,497 @@
     "id": 3,
     "title": "Esencialismus",
     "author": "Greg McKeown",
-    "short": "Vybírej méně závazků, ale věnuj jim více energie.",
-    "category": "Osobní rozvoj"
+    "short": "Méně závazků může přinést kvalitnější výsledky.\n\nMcKeown chápe esencialismus jako vědomou volbu toho, čemu věnujeme omezené zdroje. Nejde o rychlejší plnění všech požadavků.\n\nNejdříve prozkoumej možnosti, potom vyřaď méně důležité a nakonec usnadni provedení vybraných závazků. Skutečná volba vyžaduje přijetí kompromisů.",
+    "category": "Osobní rozvoj",
+    "long": "McKeown chápe esencialismus jako vědomou volbu toho, čemu věnujeme omezené zdroje. Nejde o rychlejší plnění všech požadavků.\n\nNejdříve prozkoumej možnosti, potom vyřaď méně důležité a nakonec usnadni provedení vybraných závazků. Skutečná volba vyžaduje přijetí kompromisů.\n\nPřed přijetím nabídky si vyjasni kritéria. Vytvoř si rezervu v kalendáři a odmítej zdvořile, bez zbytečných slibů.\n\nPraktický příklad: Zruš jednu málo přínosnou schůzku a volný čas věnuj prioritě.\n\nKritické hodnocení: Možnost odmítat práci je nerovnoměrně rozložená. Rodinné a pracovní povinnosti někdy nelze redukovat na osobní preference.",
+    "practice": "Zruš jednu málo přínosnou schůzku a volný čas věnuj prioritě.",
+    "quiz": [
+      {
+        "question": "Který pojem z knihy souvisí s tématem: McKeown chápe esencialismus jako vědomou volbu toho, čemu věnujeme omezené zdroje. Nejde o rychlejší plnění všech požadavků.?",
+        "options": [
+          "volba",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: volba"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Nejdříve prozkoumej možnosti, potom vyřaď méně důležité a nakonec usnadni provedení vybraných závazků. Skutečná volba vyžaduje přijetí kompromisů.?",
+        "options": [
+          "kompromis",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: kompromis"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Před přijetím nabídky si vyjasni kritéria. Vytvoř si rezervu v kalendáři a odmítej zdvořile, bez zbytečných slibů.?",
+        "options": [
+          "odmítnutí",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: odmítnutí"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Možnost odmítat práci je nerovnoměrně rozložená. Rodinné a pracovní povinnosti někdy nelze redukovat na osobní preference.?",
+        "options": [
+          "rezerva",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: rezerva"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Méně závazků může přinést kvalitnější výsledky.?",
+        "options": [
+          "kritéria",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: kritéria"
+      }
+    ],
+    "status": "draft"
   },
   {
     "id": 4,
     "title": "Getting Things Done",
     "author": "David Allen",
-    "short": "Zachycuj závazky mimo hlavu a definuj další konkrétní krok.",
-    "category": "Osobní rozvoj"
+    "short": "Spolehlivý systém úkolů snižuje potřebu držet závazky v hlavě.\n\nAllenův systém GTD převádí nejasné závazky na rozhodnutí a konkrétní kroky.\n\nPět činností systému zahrnuje zachycení, ujasnění, uspořádání, reflexi a provedení. U každé položky rozhodni, zda vyžaduje akci. Vícekrokový výsledek je projekt; jeho další krok eviduj samostatně.",
+    "category": "Osobní rozvoj",
+    "long": "Allenův systém GTD převádí nejasné závazky na rozhodnutí a konkrétní kroky.\n\nPět činností systému zahrnuje zachycení, ujasnění, uspořádání, reflexi a provedení. U každé položky rozhodni, zda vyžaduje akci. Vícekrokový výsledek je projekt; jeho další krok eviduj samostatně.\n\nKrátkou akci lze při zpracování rovnou provést, delší odložit na seznam či delegovat. Kalendář používej pro časově vázané závazky. Týdenní revize obnovuje důvěru v systém.\n\nPraktický příklad: Místo položky opravit auto napiš zavolat do servisu a objednat diagnostiku.\n\nKritické hodnocení: Příliš složitá organizace může sama spotřebovávat čas. GTD pomáhá spravovat závazky, ale samo neurčuje životní hodnoty.",
+    "practice": "Místo položky opravit auto napiš zavolat do servisu a objednat diagnostiku.",
+    "quiz": [
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Allenův systém GTD převádí nejasné závazky na rozhodnutí a konkrétní kroky.?",
+        "options": [
+          "zachycení",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: zachycení"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Pět činností systému zahrnuje zachycení, ujasnění, uspořádání, reflexi a provedení. U každé položky rozhodni, zda vyžaduje akci. Vícekrokový výsledek je projekt; jeho další krok eviduj samostatně.?",
+        "options": [
+          "další krok",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: další krok"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Krátkou akci lze při zpracování rovnou provést, delší odložit na seznam či delegovat. Kalendář používej pro časově vázané závazky. Týdenní revize obnovuje důvěru v systém.?",
+        "options": [
+          "projekt",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: projekt"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Příliš složitá organizace může sama spotřebovávat čas. GTD pomáhá spravovat závazky, ale samo neurčuje životní hodnoty.?",
+        "options": [
+          "kalendář",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: kalendář"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Spolehlivý systém úkolů snižuje potřebu držet závazky v hlavě.?",
+        "options": [
+          "týdenní revize",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: týdenní revize"
+      }
+    ],
+    "status": "draft"
   },
   {
     "id": 5,
     "title": "7 návyků skutečně efektivních lidí",
     "author": "Stephen Covey",
-    "short": "Jednej proaktivně a vycházej z dlouhodobých hodnot.",
-    "category": "Osobní rozvoj"
+    "short": "Efektivita vychází z charakteru, hodnot a spolupráce.\n\nCovey popisuje vývoj od závislosti přes samostatnost k vzájemné závislosti. První tři návyky se týkají osobní odpovědnosti, další tři mezilidských vztahů a poslední obnovy sil.\n\nProaktivita zdůrazňuje vlastní volbu reakce. Představa cílového stavu stanovuje směr a priorita důležitých činností promítá hodnoty do času. Ve vztazích hledej vzájemný prospěch, nejdříve porozuměj druhému a využívej rozdílné perspektivy.",
+    "category": "Osobní rozvoj",
+    "long": "Covey popisuje vývoj od závislosti přes samostatnost k vzájemné závislosti. První tři návyky se týkají osobní odpovědnosti, další tři mezilidských vztahů a poslední obnovy sil.\n\nProaktivita zdůrazňuje vlastní volbu reakce. Představa cílového stavu stanovuje směr a priorita důležitých činností promítá hodnoty do času. Ve vztazích hledej vzájemný prospěch, nejdříve porozuměj druhému a využívej rozdílné perspektivy.\n\nPravidelně obnovuj fyzické, mentální, sociální a duchovní zdroje. Rozlišuj naléhavost od důležitosti.\n\nPraktický příklad: Před řešením rodinného sporu vlastními slovy zopakuj, jak situaci vnímá druhý.\n\nKritické hodnocení: Rámec je hodnotový, nikoli soubor univerzálně prokázaných zákonů. Ne každý konflikt umožňuje oboustranně výhodné řešení.",
+    "practice": "Před řešením rodinného sporu vlastními slovy zopakuj, jak situaci vnímá druhý.",
+    "quiz": [
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Covey popisuje vývoj od závislosti přes samostatnost k vzájemné závislosti. První tři návyky se týkají osobní odpovědnosti, další tři mezilidských vztahů a poslední obnovy sil.?",
+        "options": [
+          "proaktivita",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: proaktivita"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Proaktivita zdůrazňuje vlastní volbu reakce. Představa cílového stavu stanovuje směr a priorita důležitých činností promítá hodnoty do času. Ve vztazích hledej vzájemný prospěch, nejdříve porozuměj druhému a využívej rozdílné perspektivy.?",
+        "options": [
+          "cílový stav",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: cílový stav"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Pravidelně obnovuj fyzické, mentální, sociální a duchovní zdroje. Rozlišuj naléhavost od důležitosti.?",
+        "options": [
+          "důležitost",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: důležitost"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Rámec je hodnotový, nikoli soubor univerzálně prokázaných zákonů. Ne každý konflikt umožňuje oboustranně výhodné řešení.?",
+        "options": [
+          "porozumění",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: porozumění"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Efektivita vychází z charakteru, hodnot a spolupráce.?",
+        "options": [
+          "obnova",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: obnova"
+      }
+    ],
+    "status": "draft"
   },
   {
     "id": 6,
     "title": "Síla zvyku",
     "author": "Charles Duhigg",
-    "short": "Návyky tvoří smyčka podnětu, rutiny a odměny.",
-    "category": "Osobní rozvoj"
+    "short": "Návyky lze zkoumat prostřednictvím opakujících se spouštěčů a odměn.\n\nDuhigg popisuje automatizované chování jednotlivců i organizací prostřednictvím smyčky návyku.\n\nPodnět spouští rutinu, po ní následuje odměna. Změna může spočívat v hledání náhradní rutiny při zachování podobného podnětu a odměny. Je potřeba zjistit, jakou potřebu chování skutečně plní.",
+    "category": "Osobní rozvoj",
+    "long": "Duhigg popisuje automatizované chování jednotlivců i organizací prostřednictvím smyčky návyku.\n\nPodnět spouští rutinu, po ní následuje odměna. Změna může spočívat v hledání náhradní rutiny při zachování podobného podnětu a odměny. Je potřeba zjistit, jakou potřebu chování skutečně plní.\n\nAutor diskutuje také klíčové návyky, které mohou ovlivnit další oblasti, a roli sociální podpory při změně.\n\nPraktický příklad: Když odpoledne saháš po telefonu, zjisti, zda hledáš odpočinek, kontakt nebo únik od náročného úkolu.\n\nKritické hodnocení: Jednoduchý model nevystihuje všechny mechanismy učení ani závislostí. Příběhy z knihy nejsou důkazem, že metoda funguje každému.",
+    "practice": "Když odpoledne saháš po telefonu, zjisti, zda hledáš odpočinek, kontakt nebo únik od náročného úkolu.",
+    "quiz": [
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Duhigg popisuje automatizované chování jednotlivců i organizací prostřednictvím smyčky návyku.?",
+        "options": [
+          "podnět",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: podnět"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Podnět spouští rutinu, po ní následuje odměna. Změna může spočívat v hledání náhradní rutiny při zachování podobného podnětu a odměny. Je potřeba zjistit, jakou potřebu chování skutečně plní.?",
+        "options": [
+          "rutina",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: rutina"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Autor diskutuje také klíčové návyky, které mohou ovlivnit další oblasti, a roli sociální podpory při změně.?",
+        "options": [
+          "odměna",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: odměna"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Jednoduchý model nevystihuje všechny mechanismy učení ani závislostí. Příběhy z knihy nejsou důkazem, že metoda funguje každému.?",
+        "options": [
+          "náhradní rutina",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: náhradní rutina"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Návyky lze zkoumat prostřednictvím opakujících se spouštěčů a odměn.?",
+        "options": [
+          "sociální podpora",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: sociální podpora"
+      }
+    ],
+    "status": "draft"
   },
   {
     "id": 7,
     "title": "Digitální minimalismus",
     "author": "Cal Newport",
-    "short": "Používej technologie záměrně podle vlastních hodnot.",
-    "category": "Osobní rozvoj"
+    "short": "Digitální nástroje mají sloužit hodnotám člověka, nikoli určovat jeho den.\n\nNewport prosazuje záměrné používání technologií a odmítá představu, že každý dílčí přínos automaticky ospravedlňuje používání aplikace.\n\nNavrhuje přibližně třicetidenní období omezení volitelných technologií. Uvolněný čas je příležitostí obnovit smysluplné činnosti. Při návratu aplikací stanov jejich účel a pravidla používání.",
+    "category": "Osobní rozvoj",
+    "long": "Newport prosazuje záměrné používání technologií a odmítá představu, že každý dílčí přínos automaticky ospravedlňuje používání aplikace.\n\nNavrhuje přibližně třicetidenní období omezení volitelných technologií. Uvolněný čas je příležitostí obnovit smysluplné činnosti. Při návratu aplikací stanov jejich účel a pravidla používání.\n\nDůležitý je čas bez neustálého příjmu cizích podnětů, osobní rozhovory a aktivní odpočinek. Technologie lze používat selektivně místo úplného odmítnutí.\n\nPraktický příklad: Ponech zprávy od rodiny, ale sociální sítě otevři pouze v předem určeném čase.\n\nKritické hodnocení: Digitální kontakt je pro některé lidi nezbytný. Omezení nesmí narušit práci, dostupnost pomoci či důležité vztahy.",
+    "practice": "Ponech zprávy od rodiny, ale sociální sítě otevři pouze v předem určeném čase.",
+    "quiz": [
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Newport prosazuje záměrné používání technologií a odmítá představu, že každý dílčí přínos automaticky ospravedlňuje používání aplikace.?",
+        "options": [
+          "hodnoty",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: hodnoty"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Navrhuje přibližně třicetidenní období omezení volitelných technologií. Uvolněný čas je příležitostí obnovit smysluplné činnosti. Při návratu aplikací stanov jejich účel a pravidla používání.?",
+        "options": [
+          "volitelné technologie",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: volitelné technologie"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Důležitý je čas bez neustálého příjmu cizích podnětů, osobní rozhovory a aktivní odpočinek. Technologie lze používat selektivně místo úplného odmítnutí.?",
+        "options": [
+          "digitální úklid",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: digitální úklid"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Digitální kontakt je pro některé lidi nezbytný. Omezení nesmí narušit práci, dostupnost pomoci či důležité vztahy.?",
+        "options": [
+          "aktivní odpočinek",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: aktivní odpočinek"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Digitální nástroje mají sloužit hodnotám člověka, nikoli určovat jeho den.?",
+        "options": [
+          "pravidla",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: pravidla"
+      }
+    ],
+    "status": "draft"
   },
   {
     "id": 8,
     "title": "Čtyři tisíce týdnů",
     "author": "Oliver Burkeman",
-    "short": "Přijmi omezenost času místo snahy zvládnout vše.",
-    "category": "Osobní rozvoj"
+    "short": "Čas je konečný a nelze zvládnout všechny možnosti.\n\nBurkeman zpochybňuje představu, že správná produktivita jednou odstraní všechny resty. Přibližně čtyři tisíce týdnů ilustrují délku osmdesátiletého života.\n\nVyšší efektivita může vytvářet další požadavky. Volba jedné činnosti znamená vzdát se jiné možnosti. Autor podporuje přijetí omezení místo nekonečné honby za kontrolou.",
+    "category": "Osobní rozvoj",
+    "long": "Burkeman zpochybňuje představu, že správná produktivita jednou odstraní všechny resty. Přibližně čtyři tisíce týdnů ilustrují délku osmdesátiletého života.\n\nVyšší efektivita může vytvářet další požadavky. Volba jedné činnosti znamená vzdát se jiné možnosti. Autor podporuje přijetí omezení místo nekonečné honby za kontrolou.\n\nVěnuj čas důležitému už nyní, omez množství současných projektů a připusť, že některé věci zůstanou nedokončené. Odpočinek nemusí ospravedlňovat budoucí výkon.\n\nPraktický příklad: Vyber dva osobní projekty a další vědomě odlož na později.\n\nKritické hodnocení: Přijetí omezení nenahrazuje plánování ani řešení nespravedlivých pracovních podmínek. Jde spíše o filozofický rámec než přesnou metodu.",
+    "practice": "Vyber dva osobní projekty a další vědomě odlož na později.",
+    "quiz": [
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Burkeman zpochybňuje představu, že správná produktivita jednou odstraní všechny resty. Přibližně čtyři tisíce týdnů ilustrují délku osmdesátiletého života.?",
+        "options": [
+          "konečnost",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: konečnost"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Vyšší efektivita může vytvářet další požadavky. Volba jedné činnosti znamená vzdát se jiné možnosti. Autor podporuje přijetí omezení místo nekonečné honby za kontrolou.?",
+        "options": [
+          "volba",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: volba"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Věnuj čas důležitému už nyní, omez množství současných projektů a připusť, že některé věci zůstanou nedokončené. Odpočinek nemusí ospravedlňovat budoucí výkon.?",
+        "options": [
+          "omezení projektů",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: omezení projektů"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Přijetí omezení nenahrazuje plánování ani řešení nespravedlivých pracovních podmínek. Jde spíše o filozofický rámec než přesnou metodu.?",
+        "options": [
+          "odpočinek",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: odpočinek"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Čas je konečný a nelze zvládnout všechny možnosti.?",
+        "options": [
+          "přijetí nejistoty",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: přijetí nejistoty"
+      }
+    ],
+    "status": "draft"
   },
   {
     "id": 9,
     "title": "Sněz tu žábu",
     "author": "Brian Tracy",
-    "short": "Začni nejdůležitějším obtížným úkolem.",
-    "category": "Osobní rozvoj"
+    "short": "Začni úkolem, jehož splnění má největší význam.\n\nTracy využívá metaforu nepříjemné žáby pro důležitou činnost, kterou člověk odkládá. Zaměřuje se na překonávání prokrastinace.\n\nStanov cíle písemně, připrav plán a rozliš úkoly podle jejich důsledků. Metoda ABCDE třídí priority; princip 80/20 připomíná nerovnoměrný přínos činností.",
+    "category": "Osobní rozvoj",
+    "long": "Tracy využívá metaforu nepříjemné žáby pro důležitou činnost, kterou člověk odkládá. Zaměřuje se na překonávání prokrastinace.\n\nStanov cíle písemně, připrav plán a rozliš úkoly podle jejich důsledků. Metoda ABCDE třídí priority; princip 80/20 připomíná nerovnoměrný přínos činností.\n\nRozděl velký úkol na zvládnutelné kroky, připrav prostředky a začni bez čekání na dokonalé podmínky. Chraň čas potřebný k dokončení.\n\nPraktický příklad: Před kontrolou běžných e-mailů připrav důležitou nabídku zákazníkovi.\n\nKritické hodnocení: Nejvyšší priorita nemusí být vždy nejobtížnější. Únava, zdravotní stav a závislosti mezi úkoly mohou vyžadovat jiný postup.",
+    "practice": "Před kontrolou běžných e-mailů připrav důležitou nabídku zákazníkovi.",
+    "quiz": [
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Tracy využívá metaforu nepříjemné žáby pro důležitou činnost, kterou člověk odkládá. Zaměřuje se na překonávání prokrastinace.?",
+        "options": [
+          "priorita",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: priorita"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Stanov cíle písemně, připrav plán a rozliš úkoly podle jejich důsledků. Metoda ABCDE třídí priority; princip 80/20 připomíná nerovnoměrný přínos činností.?",
+        "options": [
+          "písemný plán",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: písemný plán"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Rozděl velký úkol na zvládnutelné kroky, připrav prostředky a začni bez čekání na dokonalé podmínky. Chraň čas potřebný k dokončení.?",
+        "options": [
+          "důsledky",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: důsledky"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Nejvyšší priorita nemusí být vždy nejobtížnější. Únava, zdravotní stav a závislosti mezi úkoly mohou vyžadovat jiný postup.?",
+        "options": [
+          "rozložení úkolu",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: rozložení úkolu"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Začni úkolem, jehož splnění má největší význam.?",
+        "options": [
+          "zahájení",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: zahájení"
+      }
+    ],
+    "status": "draft"
   },
   {
     "id": 10,
     "title": "The One Thing",
     "author": "Gary Keller a Jay Papasan",
-    "short": "Urči činnost, která nejvíce usnadní další práci.",
-    "category": "Osobní rozvoj"
+    "short": "Hledej krok, který nejvíce zjednoduší další postup.\n\nKeller a Papasan zdůrazňují soustředění na činnost s největší pákou. Mnoho splněných úkolů nemusí znamenat významný pokrok.\n\nÚstřední otázka hledá jediný krok, jehož splnění usnadní nebo odstraní další práci. Dlouhodobé cíle lze propojit s dnešní prioritou pomocí postupného plánování.",
+    "category": "Osobní rozvoj",
+    "long": "Keller a Papasan zdůrazňují soustředění na činnost s největší pákou. Mnoho splněných úkolů nemusí znamenat významný pokrok.\n\nÚstřední otázka hledá jediný krok, jehož splnění usnadní nebo odstraní další práci. Dlouhodobé cíle lze propojit s dnešní prioritou pomocí postupného plánování.\n\nDůležitou činnost chraň v kalendáři a omez multitasking. Autoři zdůrazňují i vytváření podpůrného prostředí a návyků.\n\nPraktický příklad: Před výrobou série ověř klíčový technologický postup na zkušebním kusu.\n\nKritické hodnocení: Jedna priorita je užitečná heuristika, nikoli pravidlo pro všechny situace. Bezpečnost, péče a provozní povinnosti vyžadují souběžnou pozornost.",
+    "practice": "Před výrobou série ověř klíčový technologický postup na zkušebním kusu.",
+    "quiz": [
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Keller a Papasan zdůrazňují soustředění na činnost s největší pákou. Mnoho splněných úkolů nemusí znamenat významný pokrok.?",
+        "options": [
+          "pákový efekt",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: pákový efekt"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Ústřední otázka hledá jediný krok, jehož splnění usnadní nebo odstraní další práci. Dlouhodobé cíle lze propojit s dnešní prioritou pomocí postupného plánování.?",
+        "options": [
+          "ústřední otázka",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: ústřední otázka"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Důležitou činnost chraň v kalendáři a omez multitasking. Autoři zdůrazňují i vytváření podpůrného prostředí a návyků.?",
+        "options": [
+          "časový blok",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: časový blok"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Jedna priorita je užitečná heuristika, nikoli pravidlo pro všechny situace. Bezpečnost, péče a provozní povinnosti vyžadují souběžnou pozornost.?",
+        "options": [
+          "návyk",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: návyk"
+      },
+      {
+        "question": "Který pojem z knihy souvisí s tématem: Hledej krok, který nejvíce zjednoduší další postup.?",
+        "options": [
+          "dlouhodobý cíl",
+          "Zaručený úspěch bez úsilí",
+          "Nahrazení všech povinností náhodou"
+        ],
+        "answer": 0,
+        "explanation": "Pojem k zopakování: dlouhodobý cíl"
+      }
+    ],
+    "status": "draft"
   },
   {
     "id": 11,
