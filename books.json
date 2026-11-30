@@ -1,0 +1,702 @@
+[
+  {
+    "id": 1,
+    "title": "Atomové návyky",
+    "author": "James Clear",
+    "short": "Malé změny se kumulují; uprav prostředí a navazuj nový návyk na existující.",
+    "category": "Osobní rozvoj"
+  },
+  {
+    "id": 2,
+    "title": "Hluboká práce",
+    "author": "Cal Newport",
+    "short": "Soustředěná práce bez vyrušení zvyšuje hodnotu výsledků.",
+    "category": "Osobní rozvoj"
+  },
+  {
+    "id": 3,
+    "title": "Esencialismus",
+    "author": "Greg McKeown",
+    "short": "Vybírej méně závazků, ale věnuj jim více energie.",
+    "category": "Osobní rozvoj"
+  },
+  {
+    "id": 4,
+    "title": "Getting Things Done",
+    "author": "David Allen",
+    "short": "Zachycuj závazky mimo hlavu a definuj další konkrétní krok.",
+    "category": "Osobní rozvoj"
+  },
+  {
+    "id": 5,
+    "title": "7 návyků skutečně efektivních lidí",
+    "author": "Stephen Covey",
+    "short": "Jednej proaktivně a vycházej z dlouhodobých hodnot.",
+    "category": "Osobní rozvoj"
+  },
+  {
+    "id": 6,
+    "title": "Síla zvyku",
+    "author": "Charles Duhigg",
+    "short": "Návyky tvoří smyčka podnětu, rutiny a odměny.",
+    "category": "Osobní rozvoj"
+  },
+  {
+    "id": 7,
+    "title": "Digitální minimalismus",
+    "author": "Cal Newport",
+    "short": "Používej technologie záměrně podle vlastních hodnot.",
+    "category": "Osobní rozvoj"
+  },
+  {
+    "id": 8,
+    "title": "Čtyři tisíce týdnů",
+    "author": "Oliver Burkeman",
+    "short": "Přijmi omezenost času místo snahy zvládnout vše.",
+    "category": "Osobní rozvoj"
+  },
+  {
+    "id": 9,
+    "title": "Sněz tu žábu",
+    "author": "Brian Tracy",
+    "short": "Začni nejdůležitějším obtížným úkolem.",
+    "category": "Osobní rozvoj"
+  },
+  {
+    "id": 10,
+    "title": "The One Thing",
+    "author": "Gary Keller a Jay Papasan",
+    "short": "Urči činnost, která nejvíce usnadní další práci.",
+    "category": "Osobní rozvoj"
+  },
+  {
+    "id": 11,
+    "title": "Make Time",
+    "author": "Jake Knapp a John Zeratsky",
+    "short": "Vyber denní prioritu a chraň pozornost.",
+    "category": "Osobní rozvoj"
+  },
+  {
+    "id": 12,
+    "title": "The War of Art",
+    "author": "Steven Pressfield",
+    "short": "Tvůrčí odpor překonávej pravidelnou prací.",
+    "category": "Osobní rozvoj"
+  },
+  {
+    "id": 13,
+    "title": "So Good They Can't Ignore You",
+    "author": "Cal Newport",
+    "short": "Buduj vzácné dovednosti místo čekání na ideální vášeň.",
+    "category": "Osobní rozvoj"
+  },
+  {
+    "id": 14,
+    "title": "Range",
+    "author": "David Epstein",
+    "short": "Široké zkušenosti pomáhají řešit nové problémy.",
+    "category": "Osobní rozvoj"
+  },
+  {
+    "id": 15,
+    "title": "Grit",
+    "author": "Angela Duckworth",
+    "short": "Dlouhodobá vytrvalost a zájem podporují rozvoj.",
+    "category": "Osobní rozvoj"
+  },
+  {
+    "id": 16,
+    "title": "Myšlení rychlé a pomalé",
+    "author": "Daniel Kahneman",
+    "short": "Intuitivní úsudek je rychlý, ale náchylný ke zkreslení.",
+    "category": "Psychologie"
+  },
+  {
+    "id": 17,
+    "title": "Vliv",
+    "author": "Robert Cialdini",
+    "short": "Sociální pravidla ovlivňují naše rozhodování.",
+    "category": "Psychologie"
+  },
+  {
+    "id": 18,
+    "title": "Nastavení mysli",
+    "author": "Carol Dweck",
+    "short": "Schopnosti lze rozvíjet učením a vhodnou zpětnou vazbou.",
+    "category": "Psychologie"
+  },
+  {
+    "id": 19,
+    "title": "Flow",
+    "author": "Mihaly Csikszentmihalyi",
+    "short": "Pohlcení činností podporuje rovnováha výzvy a schopností.",
+    "category": "Psychologie"
+  },
+  {
+    "id": 20,
+    "title": "Emoční inteligence",
+    "author": "Daniel Goleman",
+    "short": "Rozpoznávání a regulace emocí pomáhá vztahům.",
+    "category": "Psychologie"
+  },
+  {
+    "id": 21,
+    "title": "Predictably Irrational",
+    "author": "Dan Ariely",
+    "short": "Kontext a očekávání systematicky ovlivňují volby.",
+    "category": "Psychologie"
+  },
+  {
+    "id": 22,
+    "title": "Nudge",
+    "author": "Richard Thaler a Cass Sunstein",
+    "short": "Uspořádání možností ovlivňuje rozhodnutí.",
+    "category": "Psychologie"
+  },
+  {
+    "id": 23,
+    "title": "The Happiness Trap",
+    "author": "Russ Harris",
+    "short": "Přijímej nepříjemné prožitky a jednej podle hodnot.",
+    "category": "Psychologie"
+  },
+  {
+    "id": 24,
+    "title": "Člověk hledá smysl",
+    "author": "Viktor Frankl",
+    "short": "Smysl lze hledat i v obtížných podmínkách.",
+    "category": "Psychologie"
+  },
+  {
+    "id": 25,
+    "title": "Stumbling on Happiness",
+    "author": "Daniel Gilbert",
+    "short": "Předpovědi budoucího štěstí bývají nepřesné.",
+    "category": "Psychologie"
+  },
+  {
+    "id": 26,
+    "title": "Quiet",
+    "author": "Susan Cain",
+    "short": "Introverze přináší vlastní silné stránky.",
+    "category": "Psychologie"
+  },
+  {
+    "id": 27,
+    "title": "The Righteous Mind",
+    "author": "Jonathan Haidt",
+    "short": "Morální úsudky často vycházejí z intuice.",
+    "category": "Psychologie"
+  },
+  {
+    "id": 28,
+    "title": "The Scout Mindset",
+    "author": "Julia Galef",
+    "short": "Upřednostňuj pravdivost před obhajobou vlastního názoru.",
+    "category": "Psychologie"
+  },
+  {
+    "id": 29,
+    "title": "Mistakes Were Made (But Not by Me)",
+    "author": "Carol Tavris a Elliot Aronson",
+    "short": "Sebezdůvodňování ztěžuje přiznání omylu.",
+    "category": "Psychologie"
+  },
+  {
+    "id": 30,
+    "title": "The Art of Thinking Clearly",
+    "author": "Rolf Dobelli",
+    "short": "Rozpoznávej opakující se chyby úsudku.",
+    "category": "Psychologie"
+  },
+  {
+    "id": 31,
+    "title": "Psychologie peněz",
+    "author": "Morgan Housel",
+    "short": "Finanční výsledky závisejí i na chování a trpělivosti.",
+    "category": "Finance a investování"
+  },
+  {
+    "id": 32,
+    "title": "Inteligentní investor",
+    "author": "Benjamin Graham",
+    "short": "Rozlišuj cenu a hodnotu a požaduj bezpečnostní rezervu.",
+    "category": "Finance a investování"
+  },
+  {
+    "id": 33,
+    "title": "A Random Walk Down Wall Street",
+    "author": "Burton Malkiel",
+    "short": "Nízké náklady a diverzifikace jsou důležité pro investora.",
+    "category": "Finance a investování"
+  },
+  {
+    "id": 34,
+    "title": "The Little Book of Common Sense Investing",
+    "author": "John Bogle",
+    "short": "Široké indexové fondy omezují náklady a riziko výběru titulů.",
+    "category": "Finance a investování"
+  },
+  {
+    "id": 35,
+    "title": "One Up On Wall Street",
+    "author": "Peter Lynch",
+    "short": "Znalost produktu může být začátkem analýzy, nikoli jejím koncem.",
+    "category": "Finance a investování"
+  },
+  {
+    "id": 36,
+    "title": "Common Stocks and Uncommon Profits",
+    "author": "Philip Fisher",
+    "short": "Hledej dlouhodobou kvalitu podniků a jejich managementu.",
+    "category": "Finance a investování"
+  },
+  {
+    "id": 37,
+    "title": "The Most Important Thing",
+    "author": "Howard Marks",
+    "short": "Riziko a cena jsou zásadní pro investiční rozhodnutí.",
+    "category": "Finance a investování"
+  },
+  {
+    "id": 38,
+    "title": "Margin of Safety",
+    "author": "Seth Klarman",
+    "short": "Bezpečnostní rezerva chrání před nejistotou odhadu.",
+    "category": "Finance a investování"
+  },
+  {
+    "id": 39,
+    "title": "The Essays of Warren Buffett",
+    "author": "Lawrence Cunningham",
+    "short": "Akcie posuzuj jako podíly na podnicích.",
+    "category": "Finance a investování"
+  },
+  {
+    "id": 40,
+    "title": "The Richest Man in Babylon",
+    "author": "George Clason",
+    "short": "Pravidelně odkládej část příjmu.",
+    "category": "Finance a investování"
+  },
+  {
+    "id": 41,
+    "title": "Your Money or Your Life",
+    "author": "Vicki Robin a Joe Dominguez",
+    "short": "Výdaje porovnávej s časem potřebným k jejich zaplacení.",
+    "category": "Finance a investování"
+  },
+  {
+    "id": 42,
+    "title": "I Will Teach You to Be Rich",
+    "author": "Ramit Sethi",
+    "short": "Automatizuj finance a utrácej vědomě.",
+    "category": "Finance a investování"
+  },
+  {
+    "id": 43,
+    "title": "The Simple Path to Wealth",
+    "author": "JL Collins",
+    "short": "Jednoduchost a nízké náklady podporují dlouhodobé investování.",
+    "category": "Finance a investování"
+  },
+  {
+    "id": 44,
+    "title": "The Black Swan",
+    "author": "Nassim Nicholas Taleb",
+    "short": "Vzácné nepředvídatelné události mohou mít zásadní dopad.",
+    "category": "Finance a investování"
+  },
+  {
+    "id": 45,
+    "title": "Fooled by Randomness",
+    "author": "Nassim Nicholas Taleb",
+    "short": "Úspěch nemusí být důkazem schopnosti.",
+    "category": "Finance a investování"
+  },
+  {
+    "id": 46,
+    "title": "Osobní MBA",
+    "author": "Josh Kaufman",
+    "short": "Podnikání propojuje tvorbu hodnoty, marketing, prodej a finance.",
+    "category": "Podnikání"
+  },
+  {
+    "id": 47,
+    "title": "Lean Startup",
+    "author": "Eric Ries",
+    "short": "Ověřuj hypotézy malými experimenty.",
+    "category": "Podnikání"
+  },
+  {
+    "id": 48,
+    "title": "Od nuly k jedničce",
+    "author": "Peter Thiel a Blake Masters",
+    "short": "Vytvářej odlišnou hodnotu místo pouhého napodobování.",
+    "category": "Podnikání"
+  },
+  {
+    "id": 49,
+    "title": "The E-Myth Revisited",
+    "author": "Michael Gerber",
+    "short": "Buduj opakovatelné procesy, ne pouze vlastní pracovní místo.",
+    "category": "Podnikání"
+  },
+  {
+    "id": 50,
+    "title": "Good to Great",
+    "author": "Jim Collins",
+    "short": "Disciplína a soustředění podporují dlouhodobý rozvoj firmy.",
+    "category": "Podnikání"
+  },
+  {
+    "id": 51,
+    "title": "The Goal",
+    "author": "Eliyahu Goldratt a Jeff Cox",
+    "short": "Výkon systému omezuje jeho úzké místo.",
+    "category": "Podnikání"
+  },
+  {
+    "id": 52,
+    "title": "High Output Management",
+    "author": "Andrew Grove",
+    "short": "Manažerský výkon se odráží ve výsledcích týmu.",
+    "category": "Podnikání"
+  },
+  {
+    "id": 53,
+    "title": "Measure What Matters",
+    "author": "John Doerr",
+    "short": "Propojuj cíle s měřitelnými klíčovými výsledky.",
+    "category": "Podnikání"
+  },
+  {
+    "id": 54,
+    "title": "The Innovator's Dilemma",
+    "author": "Clayton Christensen",
+    "short": "Zavedené firmy mohou přehlédnout nastupující technologie.",
+    "category": "Podnikání"
+  },
+  {
+    "id": 55,
+    "title": "Blue Ocean Strategy",
+    "author": "W. Chan Kim a Renée Mauborgne",
+    "short": "Hledej nové tržní prostory změnou nabídky hodnoty.",
+    "category": "Podnikání"
+  },
+  {
+    "id": 56,
+    "title": "Never Split the Difference",
+    "author": "Chris Voss a Tahl Raz",
+    "short": "Při vyjednávání využívej naslouchání a otevřené otázky.",
+    "category": "Podnikání"
+  },
+  {
+    "id": 57,
+    "title": "Getting to Yes",
+    "author": "Roger Fisher a William Ury",
+    "short": "Odděluj lidi od problému a hledej společné zájmy.",
+    "category": "Podnikání"
+  },
+  {
+    "id": 58,
+    "title": "The Mom Test",
+    "author": "Rob Fitzpatrick",
+    "short": "Ptej se zákazníků na skutečné chování místo hypotetických slibů.",
+    "category": "Podnikání"
+  },
+  {
+    "id": 59,
+    "title": "Rework",
+    "author": "Jason Fried a David Heinemeier Hansson",
+    "short": "Omez zbytečnou složitost podnikání.",
+    "category": "Podnikání"
+  },
+  {
+    "id": 60,
+    "title": "Start with Why",
+    "author": "Simon Sinek",
+    "short": "Srozumitelný účel pomáhá komunikovat směr organizace.",
+    "category": "Podnikání"
+  },
+  {
+    "id": 61,
+    "title": "Rozvíjejte naplno mozek svého dítěte",
+    "author": "Daniel Siegel a Tina Payne Bryson",
+    "short": "Pomáhej dítěti propojit emoce a přemýšlení.",
+    "category": "Výchova dětí"
+  },
+  {
+    "id": 62,
+    "title": "Jak mluvit, aby nás děti poslouchaly",
+    "author": "Adele Faber a Elaine Mazlish",
+    "short": "Uznávej pocity a formuluj konkrétní požadavky.",
+    "category": "Výchova dětí"
+  },
+  {
+    "id": 63,
+    "title": "No-Drama Discipline",
+    "author": "Daniel Siegel a Tina Payne Bryson",
+    "short": "Disciplína má učit, nikoli pouze trestat.",
+    "category": "Výchova dětí"
+  },
+  {
+    "id": 64,
+    "title": "The Explosive Child",
+    "author": "Ross Greene",
+    "short": "Obtížné chování může odrážet chybějící dovednosti.",
+    "category": "Výchova dětí"
+  },
+  {
+    "id": 65,
+    "title": "How Children Succeed",
+    "author": "Paul Tough",
+    "short": "Vývoj ovlivňují vztahy, prostředí a nekognitivní schopnosti.",
+    "category": "Výchova dětí"
+  },
+  {
+    "id": 66,
+    "title": "The Gardener and the Carpenter",
+    "author": "Alison Gopnik",
+    "short": "Vytvářej podmínky pro vývoj místo přesného formování dítěte.",
+    "category": "Výchova dětí"
+  },
+  {
+    "id": 67,
+    "title": "The Montessori Toddler",
+    "author": "Simone Davies",
+    "short": "Přizpůsob prostředí samostatnému zkoumání dítěte.",
+    "category": "Výchova dětí"
+  },
+  {
+    "id": 68,
+    "title": "The Self-Driven Child",
+    "author": "William Stixrud a Ned Johnson",
+    "short": "Podporuj přiměřenou autonomii dítěte.",
+    "category": "Výchova dětí"
+  },
+  {
+    "id": 69,
+    "title": "The Read-Aloud Handbook",
+    "author": "Jim Trelease",
+    "short": "Společné čtení podporuje jazyk a vztah ke knihám.",
+    "category": "Výchova dětí"
+  },
+  {
+    "id": 70,
+    "title": "The Anxious Generation",
+    "author": "Jonathan Haidt",
+    "short": "Autor upozorňuje na možná rizika změn dětského prostředí a digitálních návyků.",
+    "category": "Výchova dětí"
+  },
+  {
+    "id": 71,
+    "title": "Život 3.0",
+    "author": "Max Tegmark",
+    "short": "Pokročilá AI otevírá otázky cílů a budoucnosti společnosti.",
+    "category": "Technologie a AI"
+  },
+  {
+    "id": 72,
+    "title": "Superinteligence",
+    "author": "Nick Bostrom",
+    "short": "Výkonnější AI vyvolává problém kontroly a sladění cílů.",
+    "category": "Technologie a AI"
+  },
+  {
+    "id": 73,
+    "title": "Co-Intelligence",
+    "author": "Ethan Mollick",
+    "short": "AI využívej experimentálně a její výstupy ověřuj.",
+    "category": "Technologie a AI"
+  },
+  {
+    "id": 74,
+    "title": "Human Compatible",
+    "author": "Stuart Russell",
+    "short": "AI by měla zohledňovat nejistotu ohledně lidských preferencí.",
+    "category": "Technologie a AI"
+  },
+  {
+    "id": 75,
+    "title": "The Alignment Problem",
+    "author": "Brian Christian",
+    "short": "Strojové učení může reprodukovat chyby dat a cílů.",
+    "category": "Technologie a AI"
+  },
+  {
+    "id": 76,
+    "title": "Prediction Machines",
+    "author": "Ajay Agrawal, Joshua Gans a Avi Goldfarb",
+    "short": "AI snižuje cenu predikce a mění hodnotu rozhodování.",
+    "category": "Technologie a AI"
+  },
+  {
+    "id": 77,
+    "title": "The Second Machine Age",
+    "author": "Erik Brynjolfsson a Andrew McAfee",
+    "short": "Digitální technologie mění produktivitu a práci.",
+    "category": "Technologie a AI"
+  },
+  {
+    "id": 78,
+    "title": "The Coming Wave",
+    "author": "Mustafa Suleyman a Michael Bhaskar",
+    "short": "Rozšíření mocných technologií přináší obtížné otázky kontroly.",
+    "category": "Technologie a AI"
+  },
+  {
+    "id": 79,
+    "title": "Algorithms to Live By",
+    "author": "Brian Christian a Tom Griffiths",
+    "short": "Výpočetní postupy nabízejí analogie pro každodenní rozhodování.",
+    "category": "Technologie a AI"
+  },
+  {
+    "id": 80,
+    "title": "The Design of Everyday Things",
+    "author": "Don Norman",
+    "short": "Dobré rozhraní usnadňuje pochopení správné činnosti.",
+    "category": "Technologie a AI"
+  },
+  {
+    "id": 81,
+    "title": "A Brief History of Time",
+    "author": "Stephen Hawking",
+    "short": "Kosmologie zkoumá prostor, čas a vývoj vesmíru.",
+    "category": "Věda a zdraví"
+  },
+  {
+    "id": 82,
+    "title": "Cosmos",
+    "author": "Carl Sagan",
+    "short": "Vědecké poznávání propojuje lidské dějiny s vesmírem.",
+    "category": "Věda a zdraví"
+  },
+  {
+    "id": 83,
+    "title": "The Selfish Gene",
+    "author": "Richard Dawkins",
+    "short": "Evoluci lze analyzovat z perspektivy genů.",
+    "category": "Věda a zdraví"
+  },
+  {
+    "id": 84,
+    "title": "The Gene",
+    "author": "Siddhartha Mukherjee",
+    "short": "Genetika propojuje biologii, medicínu a etiku.",
+    "category": "Věda a zdraví"
+  },
+  {
+    "id": 85,
+    "title": "The Body",
+    "author": "Bill Bryson",
+    "short": "Lidské tělo tvoří vzájemně propojené biologické systémy.",
+    "category": "Věda a zdraví"
+  },
+  {
+    "id": 86,
+    "title": "Why We Sleep",
+    "author": "Matthew Walker",
+    "short": "Spánek je důležitý pro zdraví a kognitivní funkce; některá tvrzení knihy jsou diskutována.",
+    "category": "Věda a zdraví"
+  },
+  {
+    "id": 87,
+    "title": "Breath",
+    "author": "James Nestor",
+    "short": "Autor zkoumá způsoby dýchání a jejich možné účinky.",
+    "category": "Věda a zdraví"
+  },
+  {
+    "id": 88,
+    "title": "The Emperor of All Maladies",
+    "author": "Siddhartha Mukherjee",
+    "short": "Historie výzkumu rakoviny ukazuje vývoj medicínských poznatků.",
+    "category": "Věda a zdraví"
+  },
+  {
+    "id": 89,
+    "title": "The Immortal Life of Henrietta Lacks",
+    "author": "Rebecca Skloot",
+    "short": "Biomedicínský výzkum vyvolává otázky souhlasu a spravedlnosti.",
+    "category": "Věda a zdraví"
+  },
+  {
+    "id": 90,
+    "title": "The Demon-Haunted World",
+    "author": "Carl Sagan",
+    "short": "Kritické myšlení vyžaduje ověřitelné důkazy.",
+    "category": "Věda a zdraví"
+  },
+  {
+    "id": 91,
+    "title": "Sapiens",
+    "author": "Yuval Noah Harari",
+    "short": "Sdílené představy umožňují rozsáhlou lidskou spolupráci.",
+    "category": "Historie a filozofie"
+  },
+  {
+    "id": 92,
+    "title": "Homo Deus",
+    "author": "Yuval Noah Harari",
+    "short": "Technologický vývoj může měnit lidské cíle a instituce.",
+    "category": "Historie a filozofie"
+  },
+  {
+    "id": 93,
+    "title": "Factfulness",
+    "author": "Hans Rosling, Ola Rosling a Anna Rosling Rönnlund",
+    "short": "Ověřuj představy o světě pomocí dat.",
+    "category": "Historie a filozofie"
+  },
+  {
+    "id": 94,
+    "title": "Guns, Germs, and Steel",
+    "author": "Jared Diamond",
+    "short": "Autor vysvětluje rozdíly historického vývoje geografickými faktory; výklad je diskutovaný.",
+    "category": "Historie a filozofie"
+  },
+  {
+    "id": 95,
+    "title": "The Silk Roads",
+    "author": "Peter Frankopan",
+    "short": "Dějiny lze sledovat prostřednictvím propojení Eurasie.",
+    "category": "Historie a filozofie"
+  },
+  {
+    "id": 96,
+    "title": "Meditace",
+    "author": "Marcus Aurelius",
+    "short": "Soustřeď se na vlastní jednání a přijímej neovlivnitelné.",
+    "category": "Historie a filozofie"
+  },
+  {
+    "id": 97,
+    "title": "Listy Luciliovi",
+    "author": "Seneca",
+    "short": "Filozofie pomáhá kultivovat charakter a zacházení s časem.",
+    "category": "Historie a filozofie"
+  },
+  {
+    "id": 98,
+    "title": "Ústava",
+    "author": "Platón",
+    "short": "Dialog zkoumá spravedlnost, vzdělání a uspořádání obce.",
+    "category": "Historie a filozofie"
+  },
+  {
+    "id": 99,
+    "title": "Etika Nikomachova",
+    "author": "Aristotelés",
+    "short": "Dobrý život souvisí s rozvojem ctností a praktické moudrosti.",
+    "category": "Historie a filozofie"
+  },
+  {
+    "id": 100,
+    "title": "O svobodě",
+    "author": "John Stuart Mill",
+    "short": "Svoboda jednotlivce má hranice tam, kde jeho jednání škodí druhým.",
+    "category": "Historie a filozofie"
+  }
+]
